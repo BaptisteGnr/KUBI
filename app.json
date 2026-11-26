@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "KUBI",
+    "slug": "KUBI",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "fr.campustours.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "fr.campustours.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#161515"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b40df83c-64ff-456a-9fd3-bed547e41b71"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#161515"
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
