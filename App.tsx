@@ -30,7 +30,7 @@ function MainTabs({ onOpenOnboarding }: { onOpenOnboarding: () => void }) {
     <Tab.Navigator
       tabBarPosition="bottom"
       screenOptions={({ route }) => ({
-        swipeEnabled: true,
+        swipeEnabled: route.name !== 'Planning',
         tabBarActiveTintColor: colors.primary,
         tabBarInactiveTintColor: colors.textMuted,
         tabBarIndicatorStyle: {

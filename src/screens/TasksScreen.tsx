@@ -23,7 +23,7 @@ import {
   StudentTask,
 } from '../services/storage';
 import { getExamUrgency } from './TodayScreen';
-import { useThemeColors, DARK_COLORS } from '../theme/colors';
+import { RADIUS, SPACING, useThemeColors, DARK_COLORS } from '../theme/colors';
 
 type BucketKey = 'WEEK' | 'SOON' | 'LATER';
 
@@ -132,7 +132,12 @@ export default function TasksScreen() {
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.header}>
         <Text style={styles.title}>Devoirs & Contrôles</Text>
-        <TouchableOpacity style={styles.addBtn} onPress={() => setModalVisible(true)}>
+        <TouchableOpacity
+          style={styles.addBtn}
+          onPress={() => setModalVisible(true)}
+          accessibilityRole="button"
+          accessibilityLabel="Ajouter un devoir"
+        >
           <Ionicons name="add" size={22} color={colors.card} />
         </TouchableOpacity>
       </View>
@@ -157,7 +162,12 @@ export default function TasksScreen() {
 
             return (
               <View key={stateKey} style={styles.bucketContainer}>
-                <TouchableOpacity style={styles.bucketHeader} onPress={() => toggleBucket(stateKey)}>
+                <TouchableOpacity
+                  style={styles.bucketHeader}
+                  onPress={() => toggleBucket(stateKey)}
+                  accessibilityRole="button"
+                  accessibilityState={{ expanded: isOpen }}
+                >
                   <View style={styles.bucketTitleRow}>
                     <View style={[styles.bucketDot, { backgroundColor: bucket.dotColor }]} />
                     <Text style={styles.bucketTitle}>{bucket.title}</Text>
@@ -174,6 +184,9 @@ export default function TasksScreen() {
                       <TouchableOpacity
                         style={styles.checkbox}
                         onPress={async () => setTasks(await toggleTask(task.id))}
+                        accessibilityRole="checkbox"
+                        accessibilityState={{ checked: task.isCompleted }}
+                        accessibilityLabel={`Marquer ${task.title} comme ${task.isCompleted ? 'à faire' : 'terminé'}`}
                       >
                         <Ionicons
                           name={task.isCompleted ? 'checkbox' : 'square-outline'}
@@ -202,6 +215,8 @@ export default function TasksScreen() {
                       <TouchableOpacity
                         onPress={async () => setTasks(await deleteTask(task.id))}
                         style={{ padding: 6 }}
+                        accessibilityRole="button"
+                        accessibilityLabel={`Supprimer ${task.title}`}
                       >
                         <Ionicons name="trash-outline" size={18} color={colors.textMuted} />
                       </TouchableOpacity>
@@ -224,7 +239,12 @@ export default function TasksScreen() {
 
           return (
             <View key={stateKey} style={styles.bucketContainer}>
-              <TouchableOpacity style={styles.bucketHeader} onPress={() => toggleBucket(stateKey)}>
+              <TouchableOpacity
+                style={styles.bucketHeader}
+                onPress={() => toggleBucket(stateKey)}
+                accessibilityRole="button"
+                accessibilityState={{ expanded: isOpen }}
+              >
                 <View style={styles.bucketTitleRow}>
                   <View style={[styles.bucketDot, { backgroundColor: bucket.dotColor }]} />
                   <Text style={styles.bucketTitle}>{bucket.title}</Text>
@@ -331,26 +351,39 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 20,
+    paddingHorizontal: SPACING.screen,
     paddingTop: 10,
     paddingBottom: 12,
   },
-  title: { fontSize: 26, fontWeight: '800', color: colors.text },
+  title: { fontSize: 24, fontWeight: '700', color: colors.text },
   addBtn: {
     backgroundColor: colors.primary,
-    width: 38,
-    height: 38,
-    borderRadius: 19,
+    width: 44,
+    height: 44,
+    borderRadius: RADIUS.pill,
     justifyContent: 'center',
     alignItems: 'center',
   },
-  content: { padding: 20, paddingBottom: 40 },
-  sectionTitle: { fontSize: 18, fontWeight: '800', color: colors.text, marginTop: 14, marginBottom: 10 },
-  emptyBox: { backgroundColor: colors.card, padding: 18, borderRadius: 14, marginBottom: 10 },
+  content: { padding: SPACING.screen, paddingBottom: 40 },
+  sectionTitle: {
+    fontSize: 17,
+    fontWeight: '700',
+    color: colors.text,
+    marginTop: SPACING.section,
+    marginBottom: SPACING.small,
+  },
+  emptyBox: {
+    backgroundColor: colors.card,
+    padding: SPACING.card,
+    borderRadius: RADIUS.card,
+    borderWidth: 1,
+    borderColor: colors.border,
+    marginBottom: 10,
+  },
   emptyText: { color: colors.textSecondary, fontSize: 14, lineHeight: 20 },
   bucketContainer: {
     backgroundColor: colors.card,
-    borderRadius: 16,
+    borderRadius: RADIUS.card,
     padding: 12,
     marginBottom: 12,
     borderWidth: 1,
@@ -360,6 +393,7 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
+    minHeight: 44,
     paddingVertical: 4,
     paddingHorizontal: 4,
   },
@@ -378,11 +412,16 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
     alignItems: 'center',
     backgroundColor: colors.background,
     padding: 12,
-    borderRadius: 12,
+    borderRadius: RADIUS.control,
     marginTop: 8,
   },
   taskCompleted: { opacity: 0.55 },
-  checkbox: { marginRight: 10 },
+  checkbox: {
+    width: 40,
+    height: 44,
+    justifyContent: 'center',
+    marginRight: 8,
+  },
   taskTopRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
   taskTitle: { fontSize: 15, fontWeight: '600', color: colors.text, flex: 1 },
   dayTag: {
@@ -398,8 +437,8 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   taskMeta: { fontSize: 12, color: colors.textSecondary, fontWeight: '500', marginTop: 3 },
   examCard: {
     borderWidth: 1,
-    padding: 12,
-    borderRadius: 12,
+    padding: SPACING.card,
+    borderRadius: RADIUS.control,
     marginTop: 8,
   },
   examTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 },
@@ -411,8 +450,8 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   modalOverlay: { flex: 1, backgroundColor: 'rgba(0, 0, 0, 0.5)', justifyContent: 'flex-end' },
   modalContent: {
     backgroundColor: colors.card,
-    borderTopLeftRadius: 24,
-    borderTopRightRadius: 24,
+    borderTopLeftRadius: RADIUS.card,
+    borderTopRightRadius: RADIUS.card,
     padding: 24,
     paddingBottom: 36,
   },
@@ -430,15 +469,27 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   subjectPillText: { fontSize: 13, fontWeight: '600', color: colors.textSecondary },
   input: {
     backgroundColor: colors.cardSecondary,
-    borderRadius: 12,
+    borderRadius: RADIUS.control,
     padding: 14,
     fontSize: 16,
     color: colors.text,
     marginBottom: 18,
   },
   modalButtons: { flexDirection: 'row', gap: 12 },
-  cancelBtn: { flex: 1, padding: 14, borderRadius: 12, backgroundColor: colors.cardSecondary, alignItems: 'center' },
+  cancelBtn: {
+    flex: 1,
+    padding: 14,
+    borderRadius: RADIUS.control,
+    backgroundColor: colors.cardSecondary,
+    alignItems: 'center',
+  },
   cancelBtnText: { fontWeight: '700', color: colors.textSecondary },
-  saveBtn: { flex: 1, padding: 14, borderRadius: 12, backgroundColor: colors.primary, alignItems: 'center' },
+  saveBtn: {
+    flex: 1,
+    padding: 14,
+    borderRadius: RADIUS.control,
+    backgroundColor: colors.primary,
+    alignItems: 'center',
+  },
   saveBtnText: { fontWeight: '700', color: '#FFFFFF' },
 });

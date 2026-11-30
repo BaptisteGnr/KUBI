@@ -16,23 +16,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { CourseEvent } from '../services/adeParser';
 import { getCachedCourses, getTasks, addTask, StudentTask } from '../services/storage';
-import { useThemeColors, DARK_COLORS } from '../theme/colors';
-
-const TYPE_COLORS: Record<string, string> = {
-  CM: '#2563EB',
-  TD: '#16A34A',
-  TP: '#9333EA',
-  EXAM: '#DC2626',
-  OTHER: '#64748B',
-};
-
-const TYPE_LABELS: Record<string, string> = {
-  CM: 'CM',
-  TD: 'TD',
-  TP: 'TP',
-  EXAM: 'EXAM',
-  OTHER: 'AUTRE',
-};
+import { RADIUS, SPACING, useThemeColors, DARK_COLORS } from '../theme/colors';
+import { COURSE_TYPE_COLORS, COURSE_TYPE_LABELS } from '../constants/courseStyles';
 
 function formatTime(iso: string): string {
   return new Date(iso).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
@@ -159,7 +144,15 @@ export default function PlanningScreen() {
             return (
               <TouchableOpacity
                 style={[styles.dayPill, isSelected && styles.dayPillSelected]}
-                onPress={() => selectDayByIndex(index)}>
+                onPress={() => selectDayByIndex(index)}
+                accessibilityRole="button"
+                accessibilityState={{ selected: isSelected }}
+                accessibilityLabel={`${item.toLocaleDateString('fr-FR', {
+                  weekday: 'long',
+                  day: 'numeric',
+                  month: 'long',
+                })}${hasCourses ? ', avec des cours' : ''}`}
+              >
                 <Text style={[styles.dayName, isSelected && styles.dayTextSelected]}>
                   {item.toLocaleDateString('fr-FR', { weekday: 'short' }).replace('.', '')}
                 </Text>
@@ -200,7 +193,7 @@ export default function PlanningScreen() {
             dayCourses.map((course) => {
               const isCancelled = course.changeStatus === 'CANCELLED';
               const isModified = course.changeStatus === 'MODIFIED';
-              const color = isCancelled ? colors.textMuted : TYPE_COLORS[course.type];
+              const color = isCancelled ? colors.textMuted : COURSE_TYPE_COLORS[course.type];
               const courseTasks = tasks.filter((t) => t.linkedCourseUid === course.uid);
 
               return (
@@ -232,7 +225,9 @@ export default function PlanningScreen() {
                         </View>
                       )}
                       <View style={[styles.typeBadge, { backgroundColor: color }]}>
-                        <Text style={styles.typeText}>{TYPE_LABELS[course.type] || course.type}</Text>
+                        <Text style={styles.typeText}>
+                          {COURSE_TYPE_LABELS[course.type] || course.type}
+                        </Text>
                       </View>
                     </View>
                   </View>
@@ -328,18 +323,24 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 20,
+    paddingHorizontal: SPACING.screen,
     paddingTop: 10,
     paddingBottom: 12,
   },
-  title: { fontSize: 26, fontWeight: '800', color: colors.text },
-  todayBtn: { backgroundColor: colors.primarySoft, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 20 },
+  title: { fontSize: 24, fontWeight: '700', color: colors.text },
+  todayBtn: {
+    backgroundColor: colors.primarySoft,
+    paddingHorizontal: 14,
+    minHeight: 40,
+    justifyContent: 'center',
+    borderRadius: RADIUS.pill,
+  },
   todayBtnText: { color: colors.primary, fontWeight: '700', fontSize: 13 },
   daysWrapper: { paddingBottom: 12, borderBottomWidth: 1, borderBottomColor: colors.border },
   dayPill: {
     width: 52,
     height: 68,
-    borderRadius: 14,
+    borderRadius: RADIUS.control,
     backgroundColor: colors.card,
     justifyContent: 'center',
     alignItems: 'center',
@@ -352,7 +353,7 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   dayNumber: { fontSize: 18, fontWeight: '800', color: colors.text, marginTop: 2 },
   dayTextSelected: { color: colors.primary },
   courseDot: { width: 5, height: 5, borderRadius: 3, marginTop: 4 },
-  listContent: { padding: 20, paddingBottom: 40 },
+  listContent: { padding: SPACING.screen, paddingBottom: 40 },
   dateHeaderRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -368,8 +369,8 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   swipeHint: { fontSize: 12, color: colors.textMuted, fontWeight: '500' },
   courseCard: {
     backgroundColor: colors.card,
-    borderRadius: 14,
-    padding: 16,
+    borderRadius: RADIUS.card,
+    padding: SPACING.card,
     marginBottom: 12,
     borderLeftWidth: 5,
     shadowColor: colors.text,
@@ -381,8 +382,8 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   cardTopRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 },
   timeText: { fontSize: 14, fontWeight: '700', color: colors.textSecondary },
   badgesRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  typeBadge: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 6 },
-  typeText: { color: '#FFFFFF', fontSize: 20, fontWeight: '800' },
+  typeBadge: { paddingHorizontal: 8, paddingVertical: 4, borderRadius: 6 },
+  typeText: { color: '#FFFFFF', fontSize: 11, fontWeight: '700' },
   statusBadge: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 6 },
   statusText: { fontSize: 10, fontWeight: '800' },
   subjectText: { fontSize: 17, fontWeight: '700', color: colors.text, marginBottom: 6 },
@@ -392,15 +393,22 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   adminNoteText: { fontSize: 12, color: '#2563EB', fontWeight: '500', marginTop: 4 },
   linkedTasksBox: {
     marginTop: 10,
-    backgroundColor: '#F0FDF4',
-    padding: 8,
-    borderRadius: 8,
+    backgroundColor: colors.primarySoft,
+    padding: 10,
+    borderRadius: RADIUS.control,
     borderWidth: 1,
-    borderColor: '#BBF7D0',
+    borderColor: colors.primaryBorder,
   },
-  linkedTaskText: { fontSize: 13, color: '#166534', fontWeight: '600' },
+  linkedTaskText: { fontSize: 13, color: colors.primaryText, fontWeight: '600' },
   tapHint: { fontSize: 11, color: colors.textMuted, marginTop: 8, fontWeight: '500' },
-  emptyBox: { backgroundColor: colors.card, padding: 24, borderRadius: 14, alignItems: 'center' },
+  emptyBox: {
+    backgroundColor: colors.card,
+    padding: 24,
+    borderRadius: RADIUS.card,
+    borderWidth: 1,
+    borderColor: colors.border,
+    alignItems: 'center',
+  },
   emptyText: { color: colors.textSecondary, fontSize: 15 },
   modalOverlay: {
     flex: 1,
@@ -409,16 +417,16 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   },
   modalContent: {
     backgroundColor: colors.card,
-    borderTopLeftRadius: 24,
-    borderTopRightRadius: 24,
-    padding: 24,
+    borderTopLeftRadius: RADIUS.card,
+    borderTopRightRadius: RADIUS.card,
+    padding: SPACING.card,
     paddingBottom: 36,
   },
   modalTitle: { fontSize: 20, fontWeight: '800', color: colors.text, marginBottom: 4 },
   modalSubtitle: { fontSize: 14, color: colors.primary, fontWeight: '600', marginBottom: 16 },
   input: {
     backgroundColor: colors.cardSecondary,
-    borderRadius: 12,
+    borderRadius: RADIUS.control,
     padding: 14,
     fontSize: 16,
     color: colors.text,
@@ -428,7 +436,7 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   cancelBtn: {
     flex: 1,
     padding: 14,
-    borderRadius: 12,
+    borderRadius: RADIUS.control,
     backgroundColor: colors.cardSecondary,
     alignItems: 'center',
   },
@@ -436,7 +444,7 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   saveBtn: {
     flex: 1,
     padding: 14,
-    borderRadius: 12,
+    borderRadius: RADIUS.control,
     backgroundColor: colors.primary,
     alignItems: 'center',
   },

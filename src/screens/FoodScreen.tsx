@@ -19,7 +19,7 @@ import {
   getFavoriteRuId,
   setFavoriteRuId,
 } from '../services/crousService';
-import { useThemeColors } from '../theme/colors';
+import { RADIUS, SPACING, useThemeColors } from '../theme/colors';
 
 export default function FoodScreen() {
   const colors = useThemeColors();
@@ -81,6 +81,8 @@ export default function FoodScreen() {
             setRefreshing(true);
             loadData();
           }}
+          accessibilityRole="button"
+          accessibilityLabel="Actualiser les menus"
         >
           <Ionicons name="refresh" size={18} color={colors.primary} />
         </TouchableOpacity>
@@ -95,6 +97,8 @@ export default function FoodScreen() {
               dayMode === 'TODAY' && { backgroundColor: colors.card },
             ]}
             onPress={() => setDayMode('TODAY')}
+            accessibilityRole="button"
+            accessibilityState={{ selected: dayMode === 'TODAY' }}
           >
             <Text
               style={[
@@ -112,6 +116,8 @@ export default function FoodScreen() {
               dayMode === 'TOMORROW' && { backgroundColor: colors.card },
             ]}
             onPress={() => setDayMode('TOMORROW')}
+            accessibilityRole="button"
+            accessibilityState={{ selected: dayMode === 'TOMORROW' }}
           >
             <Text
               style={[
@@ -160,12 +166,18 @@ export default function FoodScreen() {
                   activeOpacity={0.75}
                   onPress={() => setExpandedId(isExpanded ? '' : ru.id)}
                   style={styles.cardHeader}
+                  accessibilityRole="button"
+                  accessibilityState={{ expanded: isExpanded }}
+                  accessibilityLabel={`${isExpanded ? 'Masquer' : 'Afficher'} les détails de ${ru.name}`}
                 >
                   <View style={{ flex: 1 }}>
                     <View style={styles.nameRow}>
                       <TouchableOpacity
                         onPress={() => handleToggleFavorite(ru.id)}
-                        style={{ marginRight: 6, padding: 2 }}
+                        style={{ width: 40, height: 40, alignItems: 'center', justifyContent: 'center' }}
+                        accessibilityRole="button"
+                        accessibilityLabel={isFav ? 'Retirer des restaurants favoris' : 'Ajouter aux restaurants favoris'}
+                        accessibilityState={{ selected: isFav }}
                       >
                         <Ionicons
                           name={isFav ? 'star' : 'star-outline'}
@@ -253,19 +265,22 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 20,
+    paddingHorizontal: SPACING.screen,
     paddingTop: 10,
     paddingBottom: 10,
   },
-  title: { fontSize: 26, fontWeight: '800' },
+  title: { fontSize: 24, fontWeight: '700' },
   subtitle: { fontSize: 13, marginTop: 2 },
   refreshBtn: {
-    padding: 10,
-    borderRadius: 14,
+    width: 44,
+    height: 44,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: RADIUS.control,
     borderWidth: 1,
   },
   daySwitchContainer: {
-    paddingHorizontal: 20,
+    paddingHorizontal: SPACING.screen,
     paddingBottom: 8,
   },
   daySwitchBox: {
@@ -275,18 +290,19 @@ const styles = StyleSheet.create({
   },
   daySwitchBtn: {
     flex: 1,
+    minHeight: 40,
     paddingVertical: 8,
-    borderRadius: 9,
+    borderRadius: RADIUS.control,
     alignItems: 'center',
   },
   daySwitchText: {
     fontSize: 13,
     fontWeight: '700',
   },
-  content: { padding: 20, paddingTop: 10, paddingBottom: 40 },
+  content: { padding: SPACING.screen, paddingTop: 10, paddingBottom: 40 },
   card: {
-    borderRadius: 18,
-    padding: 16,
+    borderRadius: RADIUS.card,
+    padding: SPACING.card,
     marginBottom: 12,
     borderWidth: 1,
   },
@@ -304,7 +320,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingHorizontal: 10,
     paddingVertical: 6,
-    borderRadius: 12,
+    borderRadius: RADIUS.control,
     gap: 6,
   },
   crowdDot: { width: 10, height: 10, borderRadius: 5 },
@@ -327,7 +343,7 @@ const styles = StyleSheet.create({
   },
   standBox: {
     padding: 12,
-    borderRadius: 12,
+    borderRadius: RADIUS.control,
     marginBottom: 8,
   },
   standTitle: { fontSize: 13, fontWeight: '800', marginBottom: 4 },
