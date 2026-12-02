@@ -51,3 +51,9 @@ npm install
 
 # 3. Démarrer le serveur de développement Expo
 npx expo start
+
+---
+
+## Licence
+
+Ce projet est distribué sous licence GNU GPLv3 — voir le fichier LICENSE pour plus de détails.
