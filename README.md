@@ -8,7 +8,7 @@
 
 * **Emploi du temps ADE hors-ligne :** Synchronisation directe depuis l'URL d'export `.ics` / `.shu` d'ADE avec mise en cache locale pour consulter ses cours même sans réseau.
 * **Configuration rapide par promo :** Sélection en un clic parmi les emplois du temps pré-enregistrés (ou import manuel via lien ADE).
-* **Menus & infos RU CROUS :** Consultation rapide des menus du midi des restaurants universitaires de Tours.
+* **Menus & infos RU CROUS :** Consultation rapide des menus du midi des restaurants universitaires de Tours (CROUStillant API).
 * **Boîte mail Zimbra intégrée :** Lecture directe des e-mails universitaires (`@etu.univ-tours.fr`), badge des messages non lus sur l'écran d'accueil, décodage automatique des accents et synchronisation de l'état lu/non-lu.
 * **Respect total de la vie privée :** Aucune donnée n'est envoyée sur un serveur tiers. Les identifiants Zimbra sont chiffrés localement dans le trousseau sécurisé du téléphone (`expo-secure-store`).
 
@@ -30,6 +30,7 @@
 * **Stockage local & sécurité :** `AsyncStorage`, `expo-secure-store`
 * **Intégrations directes :** Flux iCalendar ADE (`.ics`), API REST & SOAP JSON-RPC Zimbra 10, données CROUS
 * **Build :** EAS Build (Expo Application Services)
+* **API** : CROUStillant API https://api.croustillant.menu
 
 ---
 
