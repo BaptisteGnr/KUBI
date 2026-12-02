@@ -51,7 +51,7 @@ npm install
 
 # 3. Démarrer le serveur de développement Expo
 npx expo start
-
+```
 ---
 
 ## Licence
