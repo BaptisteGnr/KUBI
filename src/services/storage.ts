@@ -10,8 +10,6 @@ const ICS_URLS_KEY = '@campus_tours_ics_urls';
 const TASKS_KEY = '@campus_tours_tasks';
 const USER_NAME_KEY = '@campus_tours_user_name';
 
-const DEFAULT_URL = 'https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPDxwYv.shu';
-
 // Lit les URLs enregistrées, en migrant implicitement l'ancien réglage à une seule URL.
 export async function getSavedUrls(): Promise<string[]> {
   const savedUrls = await AsyncStorage.getItem(ICS_URLS_KEY);
@@ -64,12 +62,16 @@ function formatHour(iso: string): string {
 
 // Synchronise les cours depuis ADE et met à jour le cache local
 export async function syncCoursesFromAde(): Promise<CourseEvent[]> {
+  // Récupère toutes les URLs de calendriers enregistrées
   const urls = await getSavedUrls();
   if (urls.length === 0) throw new Error('Aucune URL configurée');
 
+  // Utilise un Map pour éviter les doublons de cours (basé sur l'UID)
   const freshCoursesByUid = new Map<string, CourseEvent>();
-  const maxConcurrentDownloads = 4;
+  // Limite le nombre de téléchargements simultanés pour éviter de surcharger le réseau ou le serveur ADE
+  const maxConcurrentDownloads = 3;
 
+  // Télécharge les calendriers en parallèle, mais en limitant le nombre de téléchargements simultanés
   for (let index = 0; index < urls.length; index += maxConcurrentDownloads) {
     const batch = urls.slice(index, index + maxConcurrentDownloads);
     const calendarCourses = await Promise.all(
@@ -81,6 +83,7 @@ export async function syncCoursesFromAde(): Promise<CourseEvent[]> {
     );
     calendarCourses.flat().forEach((course) => freshCoursesByUid.set(course.uid, course));
   }
+  // Récupère les cours stockés localement pour comparaison
   const freshCourses = Array.from(freshCoursesByUid.values());
   const oldCourses = await getCachedCourses();
 
