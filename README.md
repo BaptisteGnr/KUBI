@@ -1,60 +1,71 @@
-# KUBI — L'application campus de l'Université de Tours 🎓
+# KUBI
 
-**KUBI** est une application mobile open-source conçue pour simplifier le quotidien des étudiants de l'Université de Tours. Pensée pour être rapide, **100 % locale (sans serveur intermédiaire)**, elle centralise les informations essentielles de la journée sans nécessiter de création de compte.
+KUBI est une application mobile open source destinée aux étudiants de l’Université de Tours. Elle regroupe le planning universitaire, les devoirs et contrôles, les menus des restaurants universitaires et, en option, la boîte mail Zimbra.
 
----
+L’application ne possède pas de serveur KUBI : elle communique directement avec les services nécessaires (ADE, CROUStillant et Zimbra). Les calendriers, devoirs et menus mis en cache sont stockés sur l’appareil. Les identifiants Zimbra sont conservés dans le stockage sécurisé du système ; une copie locale des messages est mise en cache pour faciliter leur consultation.
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
-* **Emploi du temps ADE hors-ligne :** Synchronisation directe depuis l'URL d'export `.ics` / `.shu` d'ADE avec mise en cache locale pour consulter ses cours même sans réseau.
-* **Configuration rapide par promo :** Sélection en un clic parmi les emplois du temps pré-enregistrés (ou import manuel via lien ADE).
-* **Menus & infos RU CROUS :** Consultation rapide des menus du midi des restaurants universitaires de Tours (CROUStillant API).
-* **Boîte mail Zimbra intégrée :** Lecture directe des e-mails universitaires (`@etu.univ-tours.fr`), badge des messages non lus sur l'écran d'accueil, décodage automatique des accents et synchronisation de l'état lu/non-lu.
-* **Respect total de la vie privée :** Aucune donnée n'est envoyée sur un serveur tiers. Les identifiants Zimbra sont chiffrés localement dans le trousseau sécurisé du téléphone (`expo-secure-store`).
+- **Planning ADE** : sélection de calendriers préconfigurés ou ajout de liens iCalendar ADE (`.ics` / `.shu`), affichage des cours et détection de changements. Les cours synchronisés sont mis en cache pour une consultation hors ligne.
+- **Devoirs et contrôles** : ajout de devoirs, association à un cours et suivi des échéances et contrôles.
+- **Restaurants universitaires** : consultation des menus du jour et du lendemain, horaires et informations d’affluence fournies ou calculées par l’application.
+- **Mails Zimbra (optionnel)** : connexion avec une adresse étudiante de l’Université de Tours, consultation des messages récents et de leur contenu. L’ouverture d’un message non lu peut le marquer comme lu sur le compte Zimbra.
+- **Thèmes clair et sombre**.
 
----
+Les services externes restent soumis à leur disponibilité. Sans réseau, seules les données déjà présentes dans le cache local sont consultables.
 
-## 📱 Installation (Android)
+## Installation sur Android
 
-1. Téléchargez le dernier fichier **`kubi.apk`** depuis la page [Releases](../../releases) de ce dépôt.
-2. Ouvrez le fichier téléchargé sur votre téléphone Android.
-3. Si Android vous le demande, autorisez **« l'installation d'applications provenant de cette source »** (l'application n'étant pas encore publiée sur le Google Play Store).
-4. Lancez **KUBI**, choisissez votre promo dans la liste (ou collez votre lien ADE) et profitez de l'application.
+Télécharge l’APK de la version souhaitée depuis la page [Releases](https://github.com/BaptisteGnr/KUBI/releases), puis ouvre-le sur ton téléphone. Android peut demander d’autoriser l’installation d’applications provenant de cette source.
 
----
-
-## 🛠️ Stack technique
-
-* **Framework :** React Native & Expo (SDK 52+)
-* **Langage :** TypeScript
-* **Stockage local & sécurité :** `AsyncStorage`, `expo-secure-store`
-* **Intégrations directes :** Flux iCalendar ADE (`.ics`), API REST & SOAP JSON-RPC Zimbra 10, données CROUS
-* **Build :** EAS Build (Expo Application Services)
-* **API** : CROUStillant API https://api.croustillant.menu
-
----
-
-## 💻 Lancer le projet en local
+## Développement
 
 ### Prérequis
-* Node.js (v18 ou supérieur)
-* L'application **Expo Go** sur iOS/Android ou un émulateur
+
+- Node.js, dans une version prise en charge par Expo SDK 58
+- npm
+- Expo Go compatible avec le SDK du projet, ou un émulateur / appareil configuré pour un build de développement
 
 ### Installation et démarrage
 
 ```bash
-# 1. Cloner le dépôt
-git clone [https://github.com/VOTRE-PSEUDO/kubi.git](https://github.com/VOTRE-PSEUDO/kubi.git)
-cd kubi
-
-# 2. Installer les dépendances
+git clone https://github.com/BaptisteGnr/KUBI.git
+cd KUBI
 npm install
-
-# 3. Démarrer le serveur de développement Expo
 npx expo start
 ```
----
+
+Scanne le QR code avec Expo Go ou démarre le projet sur un émulateur depuis le terminal Expo.
+
+### Builds
+
+Le projet utilise Expo SDK 58. Les dossiers natifs `android/` et `ios/` sont présents dans le dépôt ; les changements de configuration native doivent donc être vérifiés et appliqués à ces projets lorsqu’ils sont nécessaires.
+
+Pour générer un APK Android interne avec EAS :
+
+```bash
+npx eas-cli@latest build --profile preview --platform android
+```
+
+Pour lancer un build de production Android :
+
+```bash
+npx eas-cli@latest build --profile production --platform android
+```
+
+Les builds locaux nécessitent les outils natifs correspondants (Android Studio / SDK Android ou Xcode pour iOS).
+
+## Stack technique
+
+- React Native 0.88 et Expo SDK 58
+- TypeScript
+- Stockage local : AsyncStorage
+- Stockage des identifiants Zimbra : `expo-secure-store`
+- Calendriers : flux iCalendar ADE
+- Menus : [API CROUStillant](https://api.croustillant.menu)
+- Courriels : services Zimbra de l’Université de Tours
+- Builds cloud : EAS Build
 
 ## Licence
 
-Ce projet est distribué sous licence GNU GPLv3 — voir le fichier LICENSE pour plus de détails.
+Ce projet est distribué sous licence GNU GPLv3. Voir le fichier [LICENSE](./LICENSE).

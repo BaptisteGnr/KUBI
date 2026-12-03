@@ -137,7 +137,7 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
             </View>
           )}
           <Text style={styles.badge}>UNIVERSITÉ DE TOURS</Text>
-          <Text style={styles.title}>Ton campus dans ta poche 🎓</Text>
+          <Text style={styles.title}>Ton campus dans ta poche</Text>
           <Text style={styles.subtitle}>
             Emploi du temps hors-ligne, alertes de salles modifiées, devoirs et files d'attente RU. Sans création de compte.
           </Text>
@@ -237,6 +237,7 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
               <Text style={styles.startBtnText}>Importer {calendarUrls.length === 1 ? 'mon calendrier' : 'mes calendriers'}</Text>
             )}
           </TouchableOpacity>
+          <Text style={styles.signStyle}>KUBI — Projet open-source développé par Baptiste Garnier (DI3, Polytech Tours)</Text>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
@@ -318,4 +319,5 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   removeUrlText: { color: colors.primaryText, fontSize: 12, fontWeight: '600' },
   addUrlButton: { minHeight: 42, borderRadius: 12, borderWidth: 1, borderColor: colors.border, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center', marginBottom: 18 },
   addUrlText: { color: colors.primary, fontSize: 13, fontWeight: '700' },
+  signStyle: { fontSize: 11, color: colors.textSecondary, textAlign: 'center', marginTop: 24 },
 });

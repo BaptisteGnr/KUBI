@@ -27,6 +27,7 @@ import {
 import { RADIUS, SPACING, useThemeColors, DARK_COLORS } from '../theme/colors';
 import { COURSE_TYPE_COLORS, COURSE_TYPE_LABELS } from '../constants/courseStyles';
 import ZimbraUnreadButton from '../components/ZimbraUnreadButton';
+import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 
 
 
@@ -193,7 +194,7 @@ export default function TodayScreen({ onOpenOnboarding }: TodayScreenProps) {
         ) : (
           <>
             <View style={styles.sectionHeading}>
-              <Text style={styles.sectionTitle}>À suivre</Text>
+              <Text style={styles.sectionTitle}>Cours Suivant </Text>
               <TouchableOpacity
                 onPress={() => navigation.navigate('Planning')}
                 accessibilityRole="button"
@@ -204,6 +205,7 @@ export default function TodayScreen({ onOpenOnboarding }: TodayScreenProps) {
             </View>
             {nextCourse ? (
               <View style={styles.heroCard}>
+                <Text style={styles.heroStartSmall}>Début du cours à</Text>
                 <View style={styles.courseTopRow}>
                   <Text style={styles.heroStartTimeBig}>{formatTime(nextCourse.startAt)}</Text>
                   <View style={[styles.typePill, { backgroundColor: COURSE_TYPE_COLORS[nextCourse.type] }]}>
@@ -214,9 +216,18 @@ export default function TodayScreen({ onOpenOnboarding }: TodayScreenProps) {
                 </View>
                 <Text style={styles.heroDateSmall}>{formatDateShort(nextCourse.startAt)}</Text>
                 <Text style={styles.heroSubjectBig} numberOfLines={2}>{nextCourse.subject}</Text>
-                <Text style={styles.heroMetaLine}>
-                  📍 {nextCourse.location || 'Salle non précisée'} · jusqu’à {formatTime(nextCourse.endAt)}
-                </Text>
+
+                <View style={styles.locationRow}>
+                  <MaterialIcons
+                    name="meeting-room"
+                    size={24}
+                    color={colors.text}
+                    style={styles.locationIcon}
+                  />
+                  <Text style={styles.heroMetaLine}>
+                    {nextCourse.location || 'Salle non précisée'} · jusqu’à {formatTime(nextCourse.endAt)}
+                  </Text>
+                </View>
                 {nextCourse.adminNote ? (
                   <Text style={styles.noteText} numberOfLines={2}>{nextCourse.adminNote}</Text>
                 ) : null}
@@ -372,8 +383,13 @@ const createStyles = (colors: typeof DARK_COLORS) => {
     alignItems: 'center',
     marginBottom: 4,
   },
-  heroDateSmall: {
+  heroStartSmall: {
     fontSize: 13,
+    fontWeight: '500',
+    color: colors.textSecondary,
+  },
+  heroDateSmall: {
+    fontSize: 12,
     fontWeight: '500',
     color: colors.textSecondary,
     textTransform: 'capitalize',
@@ -389,7 +405,9 @@ const createStyles = (colors: typeof DARK_COLORS) => {
     marginBottom: 8,
     lineHeight: 24,
   },
-  heroMetaLine: { fontSize: 13, fontWeight: '500', color: colors.textSecondary },
+  locationRow: { flexDirection: 'row', alignItems: 'center' },
+  locationIcon: { marginRight: 8 },
+  heroMetaLine: { flex: 1, fontSize: 14, fontWeight: '500', color: colors.textSecondary },
   noteText: {
     fontSize: 12,
     color: colors.textSecondary,

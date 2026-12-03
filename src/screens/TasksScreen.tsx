@@ -13,6 +13,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
+import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import { CourseEvent } from '../services/adeParser';
 import {
   getCachedCourses,
@@ -284,9 +285,17 @@ export default function TasksScreen() {
                         </Text>
                       </View>
                       <Text style={[styles.examSubject, { color: urgency.title }]}>{exam.subject}</Text>
-                      <Text style={[styles.examLocation, { color: urgency.sub }]}>
-                        📍 {exam.location || 'Salle à confirmer'}
-                      </Text>
+                      <View style={styles.examLocationRow}>
+                        <MaterialIcons
+                          name="meeting-room"
+                          size={16}
+                          color={urgency.sub}
+                          style={styles.examLocationIcon}
+                        />
+                        <Text style={[styles.examLocation, { color: urgency.sub }]}>
+                          {exam.location || 'Salle à confirmer'}
+                        </Text>
+                      </View>
                     </View>
                   );
                 })}
@@ -446,7 +455,9 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   examBadgeText: { color: colors.card, fontSize: 11, fontWeight: '800' },
   examDate: { fontSize: 12, fontWeight: '600' },
   examSubject: { fontSize: 15, fontWeight: '700', marginVertical: 2 },
-  examLocation: { fontSize: 12 },
+  examLocationRow: { flexDirection: 'row', alignItems: 'center', marginTop: 2 },
+  examLocationIcon: { marginRight: 6 },
+  examLocation: { flex: 1, fontSize: 12 },
   modalOverlay: { flex: 1, backgroundColor: 'rgba(0, 0, 0, 0.5)', justifyContent: 'flex-end' },
   modalContent: {
     backgroundColor: colors.card,

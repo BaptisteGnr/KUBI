@@ -18,6 +18,7 @@ import { CourseEvent } from '../services/adeParser';
 import { getCachedCourses, getTasks, addTask, StudentTask } from '../services/storage';
 import { RADIUS, SPACING, useThemeColors, DARK_COLORS } from '../theme/colors';
 import { COURSE_TYPE_COLORS, COURSE_TYPE_LABELS } from '../constants/courseStyles';
+import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 
 function formatTime(iso: string): string {
   return new Date(iso).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
@@ -235,29 +236,78 @@ export default function PlanningScreen() {
                   <Text style={[styles.subjectText, isCancelled && styles.strikeText]}>
                     {course.subject}
                   </Text>
-
-                  <Text style={styles.detailText}>📍 {course.location || 'Salle non précisée'}</Text>
-                  {course.teacher ? <Text style={styles.detailText}>👤 {course.teacher}</Text> : null}
-
+                  <View style={styles.locationRow}>
+                    <MaterialIcons
+                      name="meeting-room"
+                      size={18}
+                      color={colors.textSecondary}
+                      style={styles.locationIcon}
+                    />
+                    <Text style={styles.detailText}>
+                      {course.location || 'Salle non précisée'}
+                    </Text>
+                  </View>
+                  <View style={styles.locationRow}>
+                    <MaterialIcons
+                      name="man"
+                      size={18}
+                      color={colors.textSecondary}
+                      style={styles.locationIcon}
+                    />
+                    {course.teacher ? <Text style={styles.detailText}>{course.teacher}</Text> : null}
+                  </View>
                   {isModified && course.previousInfo ? (
-                    <Text style={styles.prevInfoText}>⚠️ {course.previousInfo}</Text>
-                  ) : null}
+                  <View style={styles.locationRow}>
+                    <MaterialIcons
+                      name="warning"
+                      size={18}
+                      color="orange"
+                      style={styles.locationIcon}
+                    />
+                    <Text style={styles.prevInfoText}>{course.previousInfo}</Text>
+                  </View>) : null}
+                  
+                  
+                  
                   {course.adminNote ? (
-                    <Text style={styles.adminNoteText}>ℹ️ {course.adminNote}</Text>
+                    <View style={styles.locationRow}>
+                    <MaterialIcons
+                        name="info"
+                        size={18}
+                        color={colors.textSecondary}
+                        style={styles.locationIcon}
+                      />
+                      <Text style={styles.adminNoteText}>{course.adminNote}</Text>
+                    </View>
                   ) : null}
 
                   {courseTasks.length > 0 && (
                     <View style={styles.linkedTasksBox}>
                       {courseTasks.map((t) => (
-                        <Text key={t.id} style={styles.linkedTaskText}>
-                          {t.isCompleted ? '✅' : '📝'} {t.title}
-                        </Text>
+                        <View key={t.id} style={styles.linkedTaskRow}>
+                          <MaterialIcons
+                            name={t.isCompleted ? 'check-box' : 'collections-bookmark'}
+                            size={18}
+                            color={t.isCompleted ? colors.primary : colors.textSecondary}
+                            style={styles.linkedTaskIcon}
+                          />
+                          <Text style={styles.linkedTaskText}>{t.title}</Text>
+                        </View>
                       ))}
                     </View>
                   )}
 
                   {!isCancelled && (
-                    <Text style={styles.tapHint}>+ Appuyer pour noter un devoir</Text>
+                    <View style={styles.locationRowAddTask}>
+                    <MaterialIcons
+                        name="add"
+                        size={18}
+                        color={colors.textSecondary}
+                        style={styles.locationIcon}
+                      />
+                      <Text style={styles.adminNoteText}>Appuyer pour noter un devoir</Text>
+                    </View>
+                    
                   )}
                 </TouchableOpacity>
               );
@@ -388,8 +438,11 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
   statusText: { fontSize: 10, fontWeight: '800' },
   subjectText: { fontSize: 17, fontWeight: '700', color: colors.text, marginBottom: 6 },
   strikeText: { textDecorationLine: 'line-through', color: colors.textSecondary },
-  detailText: { fontSize: 13, color: colors.textSecondary, marginTop: 2 },
-  prevInfoText: { fontSize: 12, color: '#D97706', fontWeight: '600', marginTop: 6 },
+  locationRow: { flexDirection: 'row', alignItems: 'center', marginTop: 2 },
+  locationRowAddTask: { flexDirection: 'row', alignItems: 'center', marginTop: 8 },
+  locationIcon: { marginRight: 8 },
+  detailText: { flex: 1, fontSize: 13, color: colors.textSecondary, marginTop: 2 },
+  prevInfoText: { flex: 1,fontSize: 12, color: '#D97706', fontWeight: '600', marginTop: 2 },
   adminNoteText: { fontSize: 12, color: '#2563EB', fontWeight: '500', marginTop: 4 },
   linkedTasksBox: {
     marginTop: 10,
@@ -399,7 +452,9 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
     borderWidth: 1,
     borderColor: colors.primaryBorder,
   },
-  linkedTaskText: { fontSize: 13, color: colors.primaryText, fontWeight: '600' },
+  linkedTaskRow: { flexDirection: 'row', alignItems: 'center', marginTop: 4 },
+  linkedTaskIcon: { marginRight: 8 },
+  linkedTaskText: { flex: 1, fontSize: 13, color: colors.primaryText, fontWeight: '600' },
   tapHint: { fontSize: 11, color: colors.textMuted, marginTop: 8, fontWeight: '500' },
   emptyBox: {
     backgroundColor: colors.card,
