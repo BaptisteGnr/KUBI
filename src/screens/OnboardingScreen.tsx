@@ -83,6 +83,9 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
     setCustomUrls((current) => current.filter((url) => url.trim() !== icsUrl));
   };
 
+  // Fonction appelée lorsque l'utilisateur appuie sur le bouton "Importer mon calendrier"
+  // Elle valide les URLs, les enregistre et synchronise les cours depuis ADE.
+  // Si une erreur survient, elle est affichée à l'utilisateur.
   const handleStart = async () => {
     setError(null);
     const cleanCustomUrls = customUrls.map((url) => url.trim()).filter(Boolean);
@@ -98,6 +101,7 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
     }
 
     setLoading(true);
+    // On sauvegarde le prénom de l'utilisateur et les URLs de calendriers, puis on synchronise les cours depuis ADE.
     try {
       await saveUserName(name);
       const previousUrlSet = [...savedUrls].sort();
@@ -237,7 +241,8 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
               <Text style={styles.startBtnText}>Importer {calendarUrls.length === 1 ? 'mon calendrier' : 'mes calendriers'}</Text>
             )}
           </TouchableOpacity>
-          <Text style={styles.signStyle}>KUBI — Projet open-source développé par Baptiste Garnier (DI3, Polytech Tours)</Text>
+          <Text style={styles.signStyle}>PolyApp — Projet open-source développé par Baptiste Garnier (DI3, Polytech Tours)</Text>
+          <Text style={styles.signStyle}>Cette application n'est pas affiliée à l'Université de Tours et Polytech Tours.</Text>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>

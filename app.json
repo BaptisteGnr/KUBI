@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "KUBI",
-    "slug": "KUBI",
-    "version": "1.1.0",
+    "name": "PolyApp",
+    "slug": "PolyApp",
+    "version": "1.1.2",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",

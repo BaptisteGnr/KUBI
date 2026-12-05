@@ -1,12 +1,16 @@
-import * as SecureStore from 'expo-secure-store';
+import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { getSecureItem, setSecureItem, deleteSecureItem } from '../utils/secureStorage';
 
 const ZIMBRA_EMAIL_KEY = 'kubi_zimbra_email';
 const ZIMBRA_PASS_KEY = 'kubi_zimbra_pass';
 const ZIMBRA_CACHE_KEY = '@kubi_zimbra_cache_v1';
 
+const ZIMBRA_HOST = 'https://webmailetuzimbra10.univ-tours.fr';
+const BASE_PROXY = Platform.OS === 'web' ? (__DEV__ ? 'http://localhost:3001/proxy/zimbra' : '/proxy/zimbra') : ZIMBRA_HOST;
 
-const ZIMBRA_INBOX_URL = 'https://webmailetuzimbra10.univ-tours.fr/home/~/inbox.json';
+const ZIMBRA_INBOX_URL = `${BASE_PROXY}/home/~/inbox.json`;
+const ZIMBRA_SOAP_URL = `${BASE_PROXY}/service/soap`;
 
 export interface ZimbraMail {
   id: string;
@@ -39,16 +43,16 @@ function toBase64(str: string): string {
 
 // Lit les identifiants Zimbra stockés de manière sécurisée, ou null si non configurés
 export async function getZimbraCredentials(): Promise<{ email: string; password: string } | null> {
-  const email = await SecureStore.getItemAsync(ZIMBRA_EMAIL_KEY);
-  const password = await SecureStore.getItemAsync(ZIMBRA_PASS_KEY);
+  const email = await getSecureItem(ZIMBRA_EMAIL_KEY);
+  const password = await getSecureItem(ZIMBRA_PASS_KEY);
   if (!email || !password) return null;
   return { email, password };
 }
 
 // Supprime les identifiants Zimbra et le cache local
 export async function disconnectZimbra(): Promise<void> {
-  await SecureStore.deleteItemAsync(ZIMBRA_EMAIL_KEY);
-  await SecureStore.deleteItemAsync(ZIMBRA_PASS_KEY);
+  await deleteSecureItem(ZIMBRA_EMAIL_KEY);
+  await deleteSecureItem(ZIMBRA_PASS_KEY);
   await AsyncStorage.removeItem(ZIMBRA_CACHE_KEY);
 }
 
@@ -107,8 +111,8 @@ export async function connectAndSyncZimbra(
   });
 
   // Sauvegarde chiffrée uniquement après validation réussie
-  await SecureStore.setItemAsync(ZIMBRA_EMAIL_KEY, cleanEmail);
-  await SecureStore.setItemAsync(ZIMBRA_PASS_KEY, password);
+  await setSecureItem(ZIMBRA_EMAIL_KEY, cleanEmail);
+  await setSecureItem(ZIMBRA_PASS_KEY, password);
   await AsyncStorage.setItem(ZIMBRA_CACHE_KEY, JSON.stringify(mails));
 
   return mails;
@@ -125,7 +129,6 @@ export async function syncZimbraInbox(): Promise<ZimbraMail[]> {
 
 /**
  * Convertit un tableau d'octets en chaîne lisible (UTF-8 ou ISO-8859-1/Windows-1252)
- * compatible avec le moteur Hermes de React Native
  */
 function bytesToString(bytes: number[], charset: string): string {
   const isLatin1 = /iso-8859|latin1|windows-1252/i.test(charset);
@@ -134,11 +137,10 @@ function bytesToString(bytes: number[], charset: string): string {
     try {
       return new TextDecoder('utf-8', { fatal: true }).decode(new Uint8Array(bytes));
     } catch {
-      // Si l'UTF-8 échoue (octets isolés type 0xE9), on bascule automatiquement en Latin-1
+      // Bascule automatiquement en Latin-1 si UTF-8 échoue
     }
   }
 
-  // Table Windows-1252 pour les caractères 0x80..0x9F (ex: 0x92 = ’)
   const win1252Map: Record<number, string> = {
     0x80: '€', 0x82: '‚', 0x83: 'ƒ', 0x84: '„', 0x85: '…',
     0x86: '†', 0x87: '‡', 0x88: 'ˆ', 0x89: '‰', 0x8a: 'Š',
@@ -160,7 +162,6 @@ function bytesToString(bytes: number[], charset: string): string {
   return out;
 }
 
-// Décode un corps Quoted-Printable en chaîne lisible, compatible avec le moteur Hermes de React Native
 function decodeQuotedPrintable(input: string, charset: string): string {
   const unfolded = input.replace(/=\r?\n/g, '');
   const bytes: number[] = [];
@@ -181,7 +182,6 @@ function decodeQuotedPrintable(input: string, charset: string): string {
   return bytesToString(bytes, charset);
 }
 
-// Décode un corps Base64 en chaîne lisible, compatible avec le moteur Hermes de React Native
 function decodeBase64Body(input: string, charset: string): string {
   const clean = input.replace(/\s+/g, '');
   const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
@@ -202,7 +202,6 @@ function decodeBase64Body(input: string, charset: string): string {
   return bytesToString(bytes, charset);
 }
 
-
 // Récupère le corps complet d'un mail Zimbra (texte brut) à partir de son ID
 export async function fetchMailFullBody(mailId: string): Promise<string> {
   const creds = await getZimbraCredentials();
@@ -210,7 +209,7 @@ export async function fetchMailFullBody(mailId: string): Promise<string> {
 
   const authHeader = 'Basic ' + toBase64(`${creds.email}:${creds.password}`);
   const response = await fetch(
-    `https://webmailetuzimbra10.univ-tours.fr/home/~/inbox?id=${encodeURIComponent(mailId)}`,
+    `${BASE_PROXY}/home/~/inbox?id=${encodeURIComponent(mailId)}`,
     {
       method: 'GET',
       headers: { Authorization: authHeader },
@@ -228,10 +227,8 @@ export async function fetchMailFullBody(mailId: string): Promise<string> {
     rawSource += String.fromCharCode(rawBytes[i]);
   }
 
-  // Déplie les en-têtes MIME sur plusieurs lignes (ex: Content-Type:\n\tboundary=...)
   const unfoldedSource = rawSource.replace(/\r?\n[ \t]+/g, ' ');
 
-  // Découpe récursive des parties MIME (multipart/mixed -> multipart/alternative -> text/plain)
   let targetPart = unfoldedSource;
   for (let depth = 0; depth < 4; depth++) {
     const boundaryMatch = targetPart.match(/boundary\s*=\s*"?([^"\r\n;]+)"?/i);
@@ -249,12 +246,10 @@ export async function fetchMailFullBody(mailId: string): Promise<string> {
     targetPart = nextPart;
   }
 
-  // Sépare les en-têtes de la partie ciblée de son contenu
   const splitMatch = targetPart.match(/\r?\n\r?\n([\s\S]*)$/);
   const headersBlock = splitMatch ? targetPart.slice(0, splitMatch.index) : '';
   let body = splitMatch ? splitMatch[1] : targetPart;
 
-  // Retire une éventuelle frontière MIME de fin (--boundary--)
   body = body.replace(/\r?\n--[^\r\n]+--?\s*$/, '');
 
   const charsetMatch = headersBlock.match(/charset\s*=\s*"?([^"\r\n;]+)"?/i);
@@ -263,7 +258,6 @@ export async function fetchMailFullBody(mailId: string): Promise<string> {
   const encodingMatch = headersBlock.match(/Content-Transfer-Encoding:\s*([^\r\n;]+)/i);
   const transferEncoding = encodingMatch ? encodingMatch[1].trim().toLowerCase() : '';
 
-  // Déclenche le décodage Quoted-Printable si déclaré OU si des séquences =C3=A9 / =\n sont présentes
   const looksLikeQP =
     transferEncoding === 'quoted-printable' ||
     /=(?:[0-9A-Fa-f]{2}|\r?\n)/.test(body);
@@ -313,10 +307,8 @@ export async function getUnreadMailsSummary(): Promise<{
     return { connected: false, unreadCount: 0 };
   }
 
-  // Lecture immédiate du cache pour ne pas ralentir l'accueil
   let mails = await getCachedMails();
 
-  // Synchronisation silencieuse en arrière-plan
   try {
     mails = await syncZimbraInbox();
   } catch {
@@ -331,13 +323,10 @@ export async function getUnreadMailsSummary(): Promise<{
   };
 }
 
-const ZIMBRA_SOAP_URL = 'https://webmailetuzimbra10.univ-tours.fr/service/soap';
-
 /**
  * Marque un mail comme lu sur Zimbra via AuthRequest + MsgActionRequest
  */
 export async function markMailAsRead(mailId: string): Promise<void> {
-  // 1. Mise à jour immédiate du cache local
   const cached = await getCachedMails();
   const updatedCache = cached.map((m) =>
     m.id === mailId ? { ...m, isUnread: false } : m
@@ -347,7 +336,6 @@ export async function markMailAsRead(mailId: string): Promise<void> {
   const creds = await getZimbraCredentials();
   if (!creds) return;
 
-  // 2. Récupération d'un authToken + csrfToken Zimbra
   const authRes = await fetch(ZIMBRA_SOAP_URL, {
     method: 'POST',
     headers: {
@@ -379,15 +367,19 @@ export async function markMailAsRead(mailId: string): Promise<void> {
     throw new Error('Jeton authToken Zimbra introuvable');
   }
 
-  // 3. Marquage du message comme lu avec le jeton de session
+  const headers: Record<string, string> = {
+    'Content-Type': 'application/json',
+    Accept: 'application/json',
+    ...(csrfToken ? { 'X-Zimbra-Csrf-Token': csrfToken } : {}),
+  };
+
+  if (Platform.OS !== 'web') {
+    headers.Cookie = `ZM_AUTH_TOKEN=${authToken}`;
+  }
+
   const actionRes = await fetch(ZIMBRA_SOAP_URL, {
     method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Accept: 'application/json',
-      Cookie: `ZM_AUTH_TOKEN=${authToken}`,
-      ...(csrfToken ? { 'X-Zimbra-Csrf-Token': csrfToken } : {}),
-    },
+    headers,
     body: JSON.stringify({
       Header: {
         context: {

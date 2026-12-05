@@ -31,7 +31,8 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "deploy:web": "npx expo export -p web && rsync -avz --delete -e 'ssh -p 2222' dist/ debian@92.222.229.107:/home/debian/APP_Polytech/dist/"
   },
   "private": true
 }

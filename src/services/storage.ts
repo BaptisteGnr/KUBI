@@ -203,13 +203,30 @@ export async function clearCachedCourses(): Promise<void> {
   await AsyncStorage.removeItem(COURSES_KEY);
 }
 
-function resolveUrl(originalUrl: string): string {
+// DEV ONLY
+const BASE_PROXY = __DEV__ ? 'http://localhost:3001' : '';
+
+export function resolveUrl(rawUrl: string): string {
+  // Sur Android / iOS natif, on garde l'URL exacte telle qu'enregistrée
   if (Platform.OS !== 'web') {
-    return originalUrl; // Sur Android / iOS natif, appel direct sans proxy
+    return rawUrl;
   }
 
-  // Sur Web (localhost ou VPS), on passe par le proxy local
-  return originalUrl
-    .replace('https://ade-web-consult.univ-tours.fr', '/proxy/ade')
-    .replace('https://zimbra.univ-tours.fr', '/proxy/zimbra');
+  try {
+    const parsed = new URL(rawUrl);
+
+    // Gère n'importe quelle URL ADE (quelle que soit la promo ou les paramètres ?resources=...)
+    if (parsed.hostname.includes('ade') && parsed.hostname.endsWith('univ-tours.fr')) {
+      return `${BASE_PROXY}/proxy/ade${parsed.pathname}${parsed.search}`;
+    }
+
+    // Gère Zimbra
+    if (parsed.hostname === 'webmailetuzimbra10.univ-tours.fr') {
+      return `${BASE_PROXY}/proxy/zimbra${parsed.pathname}${parsed.search}`;
+    }
+  } catch {
+    // Si l'URL est déjà un chemin relatif ou invalide, on la renvoie telle quelle
+  }
+
+  return rawUrl;
 }

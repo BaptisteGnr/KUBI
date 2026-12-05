@@ -1,8 +1,8 @@
-# KUBI
+# PolyApp
 
-KUBI est une application mobile open source destinée aux étudiants de l’Université de Tours. Elle regroupe le planning universitaire, les devoirs et contrôles, les menus des restaurants universitaires et, en option, la boîte mail Zimbra.
+PolyApp est une application mobile open source destinée aux étudiants de l’Université de Tours. Elle regroupe le planning universitaire, les devoirs et contrôles, les menus des restaurants universitaires et, en option, la boîte mail Zimbra.
 
-L’application ne possède pas de serveur KUBI : elle communique directement avec les services nécessaires (ADE, CROUStillant et Zimbra). Les calendriers, devoirs et menus mis en cache sont stockés sur l’appareil. Les identifiants Zimbra sont conservés dans le stockage sécurisé du système ; une copie locale des messages est mise en cache pour faciliter leur consultation.
+L’application ne possède pas de serveur PolyApp : elle communique directement avec les services nécessaires (ADE, CROUStillant et Zimbra). Les calendriers, devoirs et menus mis en cache sont stockés sur l’appareil. Les identifiants Zimbra sont conservés dans le stockage sécurisé du système ; une copie locale des messages est mise en cache pour faciliter leur consultation.
 
 ## Fonctionnalités
 
@@ -16,7 +16,7 @@ Les services externes restent soumis à leur disponibilité. Sans réseau, seule
 
 ## Installation sur Android
 
-Télécharge l’APK de la version souhaitée depuis la page [Releases](https://github.com/BaptisteGnr/KUBI/releases), puis ouvre-le sur ton téléphone. Android peut demander d’autoriser l’installation d’applications provenant de cette source.
+Télécharge l’APK de la version souhaitée depuis la page [Releases](https://github.com/BaptisteGnr/PolyApp/releases), puis ouvre-le sur ton téléphone. Android peut demander d’autoriser l’installation d’applications provenant de cette source.
 
 ## Développement
 
@@ -29,8 +29,8 @@ Télécharge l’APK de la version souhaitée depuis la page [Releases](https://
 ### Installation et démarrage
 
 ```bash
-git clone https://github.com/BaptisteGnr/KUBI.git
-cd KUBI
+git clone https://github.com/BaptisteGnr/PolyApp.git
+cd PolyApp
 npm install
 npx expo start
 ```
