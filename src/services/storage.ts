@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { CourseEvent, parseAdeIcs } from './adeParser';
-
+import { Platform } from 'react-native';
 
 
 const COURSES_KEY = '@campus_tours_courses';
@@ -25,10 +25,12 @@ export async function getSavedUrls(): Promise<string[]> {
   return legacyUrl?.trim() ? [legacyUrl.trim()] : [];
 }
 
+// Lit la première URL enregistrée, ou null si aucune n'est configurée
 export async function getSavedUrl(): Promise<string | null> {
   return (await getSavedUrls())[0] ?? null;
 }
 
+// Enregistre une ou plusieurs URLs de calendriers ADE
 export async function saveIcsUrls(urls: string[]): Promise<void> {
   const cleanUrls = Array.from(new Set(urls.map((url) => url.trim()).filter(Boolean)));
   if (cleanUrls.length === 0 || cleanUrls.some((url) => !url.startsWith('http'))) {
@@ -41,10 +43,12 @@ export async function saveIcsUrls(urls: string[]): Promise<void> {
   ]);
 }
 
+// Enregistre une seule URL de calendrier ADE (ancienne méthode)
 export async function saveIcsUrl(url: string): Promise<void> {
   await saveIcsUrls([url]);
 }
 
+// Supprime toutes les données stockées localement (cours, tâches, URLs)
 export async function clearAllData(): Promise<void> {
   await AsyncStorage.multiRemove([COURSES_KEY, ICS_URL_KEY, ICS_URLS_KEY]);
 }
@@ -76,7 +80,7 @@ export async function syncCoursesFromAde(): Promise<CourseEvent[]> {
     const batch = urls.slice(index, index + maxConcurrentDownloads);
     const calendarCourses = await Promise.all(
       batch.map(async (url) => {
-        const response = await fetch(url);
+        const response = await fetch(resolveUrl(url));
         if (!response.ok) throw new Error(`Erreur réseau ADE (${response.status})`);
         return parseAdeIcs(await response.text());
       })
@@ -197,4 +201,15 @@ export async function saveUserName(name: string): Promise<void> {
 // Supprime le cache des cours stockés localement
 export async function clearCachedCourses(): Promise<void> {
   await AsyncStorage.removeItem(COURSES_KEY);
+}
+
+function resolveUrl(originalUrl: string): string {
+  if (Platform.OS !== 'web') {
+    return originalUrl; // Sur Android / iOS natif, appel direct sans proxy
+  }
+
+  // Sur Web (localhost ou VPS), on passe par le proxy local
+  return originalUrl
+    .replace('https://ade-web-consult.univ-tours.fr', '/proxy/ade')
+    .replace('https://zimbra.univ-tours.fr', '/proxy/zimbra');
 }

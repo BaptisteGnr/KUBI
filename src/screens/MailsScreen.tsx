@@ -75,6 +75,7 @@ export default function MailsScreen() {
     })();
   }, []);
 
+  // Connexion à Zimbra et synchronisation initiale
   const handleConnect = async () => {
     if (!emailInput.trim() || !passwordInput) {
       setErrorMsg('Renseigne ton adresse @etu.univ-tours.fr et ton mot de passe ENT.');

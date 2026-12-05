@@ -37,6 +37,7 @@ function toBase64(str: string): string {
   return result;
 }
 
+// Lit les identifiants Zimbra stockés de manière sécurisée, ou null si non configurés
 export async function getZimbraCredentials(): Promise<{ email: string; password: string } | null> {
   const email = await SecureStore.getItemAsync(ZIMBRA_EMAIL_KEY);
   const password = await SecureStore.getItemAsync(ZIMBRA_PASS_KEY);
@@ -44,12 +45,14 @@ export async function getZimbraCredentials(): Promise<{ email: string; password:
   return { email, password };
 }
 
+// Supprime les identifiants Zimbra et le cache local
 export async function disconnectZimbra(): Promise<void> {
   await SecureStore.deleteItemAsync(ZIMBRA_EMAIL_KEY);
   await SecureStore.deleteItemAsync(ZIMBRA_PASS_KEY);
   await AsyncStorage.removeItem(ZIMBRA_CACHE_KEY);
 }
 
+// Récupère les mails stockés localement (cache)
 export async function getCachedMails(): Promise<ZimbraMail[]> {
   const raw = await AsyncStorage.getItem(ZIMBRA_CACHE_KEY);
   return raw ? JSON.parse(raw) : [];
@@ -157,6 +160,7 @@ function bytesToString(bytes: number[], charset: string): string {
   return out;
 }
 
+// Décode un corps Quoted-Printable en chaîne lisible, compatible avec le moteur Hermes de React Native
 function decodeQuotedPrintable(input: string, charset: string): string {
   const unfolded = input.replace(/=\r?\n/g, '');
   const bytes: number[] = [];
@@ -177,6 +181,7 @@ function decodeQuotedPrintable(input: string, charset: string): string {
   return bytesToString(bytes, charset);
 }
 
+// Décode un corps Base64 en chaîne lisible, compatible avec le moteur Hermes de React Native
 function decodeBase64Body(input: string, charset: string): string {
   const clean = input.replace(/\s+/g, '');
   const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
@@ -197,6 +202,8 @@ function decodeBase64Body(input: string, charset: string): string {
   return bytesToString(bytes, charset);
 }
 
+
+// Récupère le corps complet d'un mail Zimbra (texte brut) à partir de son ID
 export async function fetchMailFullBody(mailId: string): Promise<string> {
   const creds = await getZimbraCredentials();
   if (!creds) throw new Error('Non connecté à Zimbra.');
