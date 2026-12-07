@@ -26,8 +26,10 @@ import {
   markMailAsRead,
 } from '../services/zimbraService';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { usePostHog } from 'posthog-react-native';
 
 export default function MailsScreen() {
+  const posthog = usePostHog();
   const isDark = useColorScheme() === 'dark';
   const insets = useSafeAreaInsets();
 
@@ -81,6 +83,7 @@ export default function MailsScreen() {
       setErrorMsg('Renseigne ton adresse @etu.univ-tours.fr et ton mot de passe ENT.');
       return;
     }
+    posthog.capture('connection_attempted', { connection_type: 'zimbra' });
     setLoading(true);
     setErrorMsg(null);
     try {
@@ -89,7 +92,9 @@ export default function MailsScreen() {
       setUserEmail(emailInput.trim().toLowerCase());
       setPasswordInput('');
       setIsConnected(true);
+      posthog.capture('connection_succeeded', { connection_type: 'zimbra' });
     } catch (err: any) {
+      posthog.capture('connection_failed', { connection_type: 'zimbra' });
       setErrorMsg(err?.message || 'Connexion impossible à Zimbra.');
     } finally {
       setLoading(false);
@@ -119,6 +124,7 @@ export default function MailsScreen() {
           style: 'destructive',
           onPress: async () => {
             await disconnectZimbra();
+            posthog.capture('connection_disconnected', { connection_type: 'zimbra' });
             setIsConnected(false);
             setMails([]);
             setUserEmail('');

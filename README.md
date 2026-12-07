@@ -55,6 +55,45 @@ npx eas-cli@latest build --profile production --platform android
 
 Les builds locaux nécessitent les outils natifs correspondants (Android Studio / SDK Android ou Xcode pour iOS).
 
+## Analytics (PostHog)
+
+L’application envoie ses événements PostHog vers le projet hébergé dans l’Union européenne (`https://eu.i.posthog.com`). Le SDK est initialisé dans `App.tsx` avec le jeton de projet public. AsyncStorage est utilisé pour conserver la file d’événements sur Android et sur le web.
+
+### Installation
+
+Les dépendances utilisées par PostHog sont installées avec Expo :
+
+```bash
+npx expo install posthog-react-native@5 expo-application expo-device expo-localization
+```
+
+Après l’ajout ou la mise à jour des dépendances natives, reconstruis l’application Android, par exemple avec `npx expo run:android` ou un build EAS. Le projet utilise React Navigation 7 : les changements d’écran sont donc envoyés explicitement par `App.tsx`. Sur mobile, le SDK capture aussi les événements de cycle de vie de l’application.
+
+### Événements personnalisés
+
+Dans un composant React situé sous `PostHogProvider`, récupère le client avec `usePostHog`, puis envoie des événements pertinents :
+
+```tsx
+import { Button } from 'react-native';
+import { usePostHog } from 'posthog-react-native';
+
+function MyComponent() {
+	const posthog = usePostHog();
+
+	const handleAction = () => {
+		posthog.capture('feature_used', { feature: 'planning' });
+	};
+
+	return <Button title="Ouvrir le planning" onPress={handleAction} />;
+}
+```
+
+Pour vérifier la collecte, lance l’application Android ou web et consulte les événements en direct dans PostHog. N’envoie pas de mots de passe, de jetons ni de contenu de courriels dans les propriétés d’événement.
+
+Les connexions ADE et Zimbra envoient `connection_attempted`, `connection_succeeded` ou `connection_failed`, avec `connection_type` égal à `ade` ou `zimbra`. Une déconnexion Zimbra envoie `connection_disconnected`. Les URL de calendrier, adresses e-mail et mots de passe ne sont pas transmis.
+
+Chaque événement reçoit également les propriétés persistantes `platform_type` (`web`, `android`, `ios`, etc.) et `app_version`. Le SDK ne distingue pas un navigateur d’une PWA : les deux sont enregistrés comme `web`.
+
 ## Stack technique
 
 - React Native 0.88 et Expo SDK 58

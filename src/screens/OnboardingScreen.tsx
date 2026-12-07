@@ -15,6 +15,7 @@ import { clearCachedCourses, getSavedUrls, getUserName, saveIcsUrls, saveUserNam
 import { useThemeColors, DARK_COLORS } from '../theme/colors';
 import PresetCalendarPicker from '../components/PresetCalendarPicker';
 import { PRESET_CALENDARS } from '../constants/presetCalendars';
+import { usePostHog } from 'posthog-react-native';
 
 
 interface Props {
@@ -23,6 +24,7 @@ interface Props {
 }
 
 export default function OnboardingScreen({ onComplete, onClose }: Props) {
+  const posthog = usePostHog();
   const colors = useThemeColors();
   const styles = createStyles(colors);
   const [name, setName] = useState('');
@@ -100,6 +102,7 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
       return;
     }
 
+    posthog.capture('connection_attempted', { connection_type: 'ade' });
     setLoading(true);
     // On sauvegarde le prénom de l'utilisateur et les URLs de calendriers, puis on synchronise les cours depuis ADE.
     try {
@@ -118,8 +121,13 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
         cleanUrls.filter((url) => !PRESET_CALENDARS.some((preset) => preset.icsUrl === url))
       );
       await syncCoursesFromAde();
+      posthog.capture('connection_succeeded', {
+        connection_type: 'ade',
+        calendar_count: cleanUrls.length,
+      });
       onComplete();
     } catch (e) {
+      posthog.capture('connection_failed', { connection_type: 'ade' });
       setError("Impossible de lire un calendrier. Vérifie que les liens ADE sont valides et accessibles.");
     } finally {
       setLoading(false);

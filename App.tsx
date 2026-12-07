@@ -1,10 +1,13 @@
-import React, { useEffect, useState } from 'react';
-import { useColorScheme } from 'react-native';
-import { NavigationContainer, DefaultTheme, DarkTheme } from '@react-navigation/native';
+import React, { useEffect, useRef, useState } from 'react';
+import { Platform, useColorScheme } from 'react-native';
+import { NavigationContainer, DefaultTheme, DarkTheme, useNavigationContainerRef, type ParamListBase } from '@react-navigation/native';
 import { createMaterialTopTabNavigator } from '@react-navigation/material-top-tabs';
 import { Ionicons } from '@expo/vector-icons';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
+import Constants from 'expo-constants';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { PostHogProvider, usePostHog } from 'posthog-react-native';
 
 import TodayScreen from './src/screens/TodayScreen';
 import PlanningScreen from './src/screens/PlanningScreen';
@@ -81,13 +84,29 @@ function MainTabs({ onOpenOnboarding }: { onOpenOnboarding: () => void }) {
   );
 }
 
-export default function App() {
+function AppContent() {
+  const posthog = usePostHog();
+  const navigationRef = useNavigationContainerRef<ParamListBase>();
+  const lastScreenName = useRef<string | undefined>(undefined);
   const scheme = useColorScheme();
   const colors = useThemeColors();
   const [isReady, setIsReady] = useState(false);
   const [hasUrl, setHasUrl] = useState(false);
   const [showOnboarding, setShowOnboarding] = useState(false);
 
+  useEffect(() => {
+  posthog?.register({
+    platform_type: Platform.OS === 'web' ? 'pwa' : Platform.OS,
+  });
+}, [posthog]);
+
+  const captureCurrentScreen = () => {
+    const screenName = navigationRef.getCurrentRoute()?.name;
+    if (screenName && screenName !== lastScreenName.current) {
+      posthog.screen(screenName);
+      lastScreenName.current = screenName;
+    }
+  };
 
   useEffect(() => {
     getSavedUrl().then((url) => {
@@ -95,6 +114,12 @@ export default function App() {
       setIsReady(true);
     });
   }, []);
+
+  useEffect(() => {
+    if (isReady && (!hasUrl || showOnboarding)) {
+      posthog.screen('Onboarding');
+    }
+  }, [hasUrl, isReady, posthog, showOnboarding]);
 
   if (!isReady) return null;
 
@@ -115,10 +140,30 @@ export default function App() {
           onClose={hasUrl ? () => setShowOnboarding(false) : undefined}
         />
       ) : (
-        <NavigationContainer theme={navTheme}>
+        <NavigationContainer
+          ref={navigationRef}
+          theme={navTheme}
+          onReady={captureCurrentScreen}
+          onStateChange={captureCurrentScreen}
+        >
           <MainTabs onOpenOnboarding={() => setShowOnboarding(true)} />
         </NavigationContainer>
       )}
     </SafeAreaProvider>
+  );
+}
+
+export default function App() {
+  return (
+    <PostHogProvider
+      projectToken="phc_pkFvpw8kXLUxMSig4mG5cnHc87dKKNsBgCsinVgNJVSz"
+      options={{
+        host: 'https://eu.i.posthog.com',
+        customStorage: AsyncStorage,
+      }}
+      autocapture={{ captureScreens: false }}
+    >
+      <AppContent />
+    </PostHogProvider>
   );
 }
