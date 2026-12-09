@@ -1,0 +1,4111 @@
+[
+  {
+    "id": "30992",
+    "name": "EGE_FISA",
+    "department": "EGE_FISA",
+    "path": [
+      "EGE_FISA"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/MYzOX0nZ.shu"
+  },
+  {
+    "id": "30993",
+    "name": "3A_EGE_FISA",
+    "department": "EGE_FISA",
+    "path": [
+      "EGE_FISA",
+      "3A_EGE_FISA"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmOkK3r.shu"
+  },
+  {
+    "id": "30998",
+    "name": "3A_EGE_FISA_Gr3",
+    "department": "EGE_FISA",
+    "path": [
+      "EGE_FISA",
+      "3A_EGE_FISA",
+      "3A_EGE_FISA_Gr3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5Yr2LVYO.shu"
+  },
+  {
+    "id": "9600",
+    "name": "EGE_FISE",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQDapn6.shu"
+  },
+  {
+    "id": "9740",
+    "name": "3A_EGE_FISE",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "3A_EGE_FISE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQDzmn6.shu"
+  },
+  {
+    "id": "10057",
+    "name": "3A_EGE_FISE_Gr1",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "3A_EGE_FISE",
+      "3A_EGE_FISE_Gr1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LDKE3A.shu"
+  },
+  {
+    "id": "11173",
+    "name": "3A_EGE_FISE_Gr2",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "3A_EGE_FISE",
+      "3A_EGE_FISE_Gr2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYamZKYl.shu"
+  },
+  {
+    "id": "11884",
+    "name": "4A_EGE_FISE",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "4A_EGE_FISE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ZYj4v0WB.shu"
+  },
+  {
+    "id": "18863",
+    "name": "4A_EGE_FISE_Semestre7",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "4A_EGE_FISE",
+      "4A_EGE_FISE_Semestre7"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WOka8WP.shu"
+  },
+  {
+    "id": "18864",
+    "name": "4A_EGE_FISE_Gr1",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "4A_EGE_FISE",
+      "4A_EGE_FISE_Semestre7",
+      "4A_EGE_FISE_Gr1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/mWbRLGW2.shu"
+  },
+  {
+    "id": "18928",
+    "name": "4A_EGE_FISE_Gr2",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "4A_EGE_FISE",
+      "4A_EGE_FISE_Semestre7",
+      "4A_EGE_FISE_Gr2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/kYkOowYA.shu"
+  },
+  {
+    "id": "18929",
+    "name": "4A_EGE_FISE_Semestre8",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "4A_EGE_FISE",
+      "4A_EGE_FISE_Semestre8"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYgMzBWJ.shu"
+  },
+  {
+    "id": "18930",
+    "name": "4A_ESEE_FISE_Gr1",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "4A_EGE_FISE",
+      "4A_EGE_FISE_Semestre8",
+      "4A_ESEE_FISE_Gr1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmOrO3r.shu"
+  },
+  {
+    "id": "18931",
+    "name": "4A_SEE_FISE_Gr2",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "4A_EGE_FISE",
+      "4A_EGE_FISE_Semestre8",
+      "4A_SEE_FISE_Gr2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/wWx97e39.shu"
+  },
+  {
+    "id": "18943",
+    "name": "5A_EGE_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rY6qpm3z.shu"
+  },
+  {
+    "id": "19142",
+    "name": "5A_ESEE_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_ESEE_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYaMQ8Yl.shu"
+  },
+  {
+    "id": "18945",
+    "name": "5A_ESEE_ERE_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_ESEE_CPro_Alternants",
+      "5A_ESEE_ERE_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/Xnmv6OWr.shu"
+  },
+  {
+    "id": "18946",
+    "name": "5A_ESEE_MIC_A_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_ESEE_CPro_Alternants",
+      "5A_ESEE_MIC_A_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ZYj8G0WB.shu"
+  },
+  {
+    "id": "19139",
+    "name": "5A_ESEE_MIC_B_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_ESEE_CPro_Alternants",
+      "5A_ESEE_MIC_B_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WO1d5YP.shu"
+  },
+  {
+    "id": "19487",
+    "name": "5A_ESEE_MIC_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_ESEE_CPro_Alternants",
+      "5A_ESEE_MIC_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/2YXzd9WD.shu"
+  },
+  {
+    "id": "17689",
+    "name": "5A_ESEE_MIC_C_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_ESEE_CPro_Alternants",
+      "5A_ESEE_MIC_C_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQpkBn6.shu"
+  },
+  {
+    "id": "18626",
+    "name": "5A_ESEE_MIC_D_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_ESEE_CPro_Alternants",
+      "5A_ESEE_MIC_D_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YrNQ5YO.shu"
+  },
+  {
+    "id": "19141",
+    "name": "5A_SEE_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_SEE_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYam9JYl.shu"
+  },
+  {
+    "id": "18947",
+    "name": "5A_SEE_ERE_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_SEE_CPro_Alternants",
+      "5A_SEE_ERE_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/EYlKoR3a.shu"
+  },
+  {
+    "id": "19136",
+    "name": "5A_SEE_MIC_A_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_SEE_CPro_Alternants",
+      "5A_SEE_MIC_A_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o3JEdgWr.shu"
+  },
+  {
+    "id": "19140",
+    "name": "5A_SEE_MIC_B_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_SEE_CPro_Alternants",
+      "5A_SEE_MIC_B_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rYBEGz3x.shu"
+  },
+  {
+    "id": "19488",
+    "name": "5A_SEE_MIC_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_SEE_CPro_Alternants",
+      "5A_SEE_MIC_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/83DEoJYx.shu"
+  },
+  {
+    "id": "18822",
+    "name": "5A_SEE_MIC_C_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_SEE_CPro_Alternants",
+      "5A_SEE_MIC_C_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/qnqbMaWJ.shu"
+  },
+  {
+    "id": "18824",
+    "name": "5A_SEE_MIC_D_CPro_Alternants",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_CPro_Alternants",
+      "5A_SEE_CPro_Alternants",
+      "5A_SEE_MIC_D_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/m32jlm3k.shu"
+  },
+  {
+    "id": "18934",
+    "name": "5A_EGE_FISE",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VE4NWb.shu"
+  },
+  {
+    "id": "18935",
+    "name": "5A_ESEE_FISE",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_ESEE_FISE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3d8zv3e.shu"
+  },
+  {
+    "id": "18937",
+    "name": "5A_ESEE_FISE_ERE",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_ESEE_FISE",
+      "5A_ESEE_FISE_ERE"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/Xn0ZLr37.shu"
+  },
+  {
+    "id": "19489",
+    "name": "5A_ESEE_FISE_MIC",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_ESEE_FISE",
+      "5A_ESEE_FISE_MIC"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53yV6bYj.shu"
+  },
+  {
+    "id": "18938",
+    "name": "5A_ESEE_FISE_MIC_A",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_ESEE_FISE",
+      "5A_ESEE_FISE_MIC_A"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3dpyk3e.shu"
+  },
+  {
+    "id": "19137",
+    "name": "5A_ESEE_FISE_MIC_B",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_ESEE_FISE",
+      "5A_ESEE_FISE_MIC_B"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53wpvPYy.shu"
+  },
+  {
+    "id": "18871",
+    "name": "5A_ESEE_FISE_MIC_C",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_ESEE_FISE",
+      "5A_ESEE_FISE_MIC_C"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/Xn0Zrl37.shu"
+  },
+  {
+    "id": "19250",
+    "name": "5A_ESEE_FISE_MIC_D",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_ESEE_FISE",
+      "5A_ESEE_FISE_MIC_D"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35kmynR.shu"
+  },
+  {
+    "id": "18939",
+    "name": "5A_SEE_FISE",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_SEE_FISE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/L3ZvRD3J.shu"
+  },
+  {
+    "id": "18940",
+    "name": "5A_SEE_FISE_ERE",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_SEE_FISE",
+      "5A_SEE_FISE_ERE"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KW75x4YM.shu"
+  },
+  {
+    "id": "19490",
+    "name": "5A_SEE_FISE_MIC",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_SEE_FISE",
+      "5A_SEE_FISE_MIC"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ynAEvonw.shu"
+  },
+  {
+    "id": "18941",
+    "name": "5A_SEE_FISE_MIC_A",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_SEE_FISE",
+      "5A_SEE_FISE_MIC_A"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/L3ZvyD3J.shu"
+  },
+  {
+    "id": "19138",
+    "name": "5A_SEE_FISE_MIC_B",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_SEE_FISE",
+      "5A_SEE_FISE_MIC_B"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3e9y735.shu"
+  },
+  {
+    "id": "19392",
+    "name": "5A_SEE_FISE_MIC_C",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_SEE_FISE",
+      "5A_SEE_FISE_MIC_C"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/134dL43k.shu"
+  },
+  {
+    "id": "19482",
+    "name": "5A_SEE_FISE_MIC_D",
+    "department": "EGE_FISE",
+    "path": [
+      "EGE_FISE",
+      "5A_EGE_FISE",
+      "5A_SEE_FISE",
+      "5A_SEE_FISE_MIC_D"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/OnEEbynr.shu"
+  },
+  {
+    "id": "18502",
+    "name": "GAE",
+    "department": "GAE",
+    "path": [
+      "GAE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNmGg3v.shu"
+  },
+  {
+    "id": "18503",
+    "name": "3A_GAE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "3A_GAE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YGDg4nJ.shu"
+  },
+  {
+    "id": "18576",
+    "name": "3A_GAE_G1",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "3A_GAE",
+      "3A_GAE_G1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YrO4mnO.shu"
+  },
+  {
+    "id": "18577",
+    "name": "3A_GAE_G2",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "3A_GAE",
+      "3A_GAE_G2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LDjm3A.shu"
+  },
+  {
+    "id": "18885",
+    "name": "3A_GAE_G3",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "3A_GAE",
+      "3A_GAE_G3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/kYkzm03A.shu"
+  },
+  {
+    "id": "18578",
+    "name": "4A_GAE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/kYkOkGYA.shu"
+  },
+  {
+    "id": "18579",
+    "name": "4A_GAE_G1",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE",
+      "4A_GAE_G1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPzm5Wv.shu"
+  },
+  {
+    "id": "18580",
+    "name": "4A_GAE_G2",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE",
+      "4A_GAE_G2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8Eb1W8.shu"
+  },
+  {
+    "id": "18769",
+    "name": "4A_GAE_IMATGE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE",
+      "4A_GAE_IMATGE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/EYl7oz3a.shu"
+  },
+  {
+    "id": "18582",
+    "name": "4A IMATGE_ADAGE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE",
+      "4A_GAE_IMATGE",
+      "4A IMATGE_ADAGE"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8EbpW8.shu"
+  },
+  {
+    "id": "18581",
+    "name": "4A IMATGE_IMA",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE",
+      "4A_GAE_IMATGE",
+      "4A IMATGE_IMA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/Xnmy2lnr.shu"
+  },
+  {
+    "id": "18768",
+    "name": "4A_GAE_UIT",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE",
+      "4A_GAE_UIT"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNmyX3v.shu"
+  },
+  {
+    "id": "18583",
+    "name": "4A UIT_ITI",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE",
+      "4A_GAE_UIT",
+      "4A UIT_ITI"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3p2wvnA.shu"
+  },
+  {
+    "id": "18584",
+    "name": "4A UIT_RESEAU",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "4A_GAE",
+      "4A_GAE_UIT",
+      "4A UIT_RESEAU"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/M3MRZ9YB.shu"
+  },
+  {
+    "id": "18585",
+    "name": "5A_GAE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ZYjozKnB.shu"
+  },
+  {
+    "id": "31059",
+    "name": "5A_GAE_G1",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_G1"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYaMX2Yl.shu"
+  },
+  {
+    "id": "31057",
+    "name": "5A_GAE_G1",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_G1",
+      "5A_GAE_G1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LDJ93A.shu"
+  },
+  {
+    "id": "18586",
+    "name": "5A_GAE_G1_CPro_Alternants",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_G1",
+      "5A_GAE_G1_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53yr8dYj.shu"
+  },
+  {
+    "id": "31060",
+    "name": "5A_GAE_G2",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_G2"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LNaMnA.shu"
+  },
+  {
+    "id": "18587",
+    "name": "5A_GAE_G2",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_G2",
+      "5A_GAE_G2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ynA4k8Yw.shu"
+  },
+  {
+    "id": "31058",
+    "name": "5A_GAE_G2_CPro_Alternants",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_G2",
+      "5A_GAE_G2_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3dGaEWe.shu"
+  },
+  {
+    "id": "18770",
+    "name": "5A_GAE_IMATGE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_IMATGE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmvxOWr.shu"
+  },
+  {
+    "id": "31053",
+    "name": "5A_IMATGE_ADAGE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_IMATGE",
+      "5A_IMATGE_ADAGE"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53yZqlYj.shu"
+  },
+  {
+    "id": "18589",
+    "name": "5A_IMATGE_ADAGE_CPro_Alternants",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_IMATGE",
+      "5A_IMATGE_ADAGE_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/LW14a4na.shu"
+  },
+  {
+    "id": "18588",
+    "name": "5A_IMATGE_IMA",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_IMATGE",
+      "5A_IMATGE_IMA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8E0dW8.shu"
+  },
+  {
+    "id": "31054",
+    "name": "5A_IMATGE_IMA_CPro_Alternants",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_IMATGE",
+      "5A_IMATGE_IMA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQDJBn6.shu"
+  },
+  {
+    "id": "18771",
+    "name": "5A_GAE_UIT",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_UIT"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/wWx9Ge39.shu"
+  },
+  {
+    "id": "18590",
+    "name": "5A_UIT_ITI",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_UIT",
+      "5A_UIT_ITI"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/M3MDJkWB.shu"
+  },
+  {
+    "id": "31055",
+    "name": "5A_UIT_ITI_CPro_Alternants",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_UIT",
+      "5A_UIT_ITI_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53yrQRYj.shu"
+  },
+  {
+    "id": "18591",
+    "name": "5A_UIT_RESEAU",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_UIT",
+      "5A_UIT_RESEAU"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPDj1Yv.shu"
+  },
+  {
+    "id": "31056",
+    "name": "5A_UIT_RESEAU_CPro_Alternants",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "5A_GAE",
+      "5A_GAE_UIT",
+      "5A_UIT_RESEAU_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3d8lG3e.shu"
+  },
+  {
+    "id": "15586",
+    "name": "M1PS_URP",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "M1PS_URP"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3poV5WA.shu"
+  },
+  {
+    "id": "18594",
+    "name": "M1PS_URP",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "M1PS_URP",
+      "M1PS_URP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9E9PnP.shu"
+  },
+  {
+    "id": "16291",
+    "name": "M1_ECOC_DAE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "M1_ECOC_DAE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYam8zYl.shu"
+  },
+  {
+    "id": "19485",
+    "name": "M1_ECOC_DAE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "M1_ECOC_DAE",
+      "M1_ECOC_DAE"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rYBEym3x.shu"
+  },
+  {
+    "id": "31421",
+    "name": "M2PS_URP",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "M2PS_URP"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9EqqnP.shu"
+  },
+  {
+    "id": "31439",
+    "name": "M2PS_URP",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "M2PS_URP",
+      "M2PS_URP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VPyKnb.shu"
+  },
+  {
+    "id": "30303",
+    "name": "M2_ECOC_DAE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "M2_ECOC_DAE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmvBKWr.shu"
+  },
+  {
+    "id": "30304",
+    "name": "M2_ECOC_DAE",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "M2_ECOC_DAE",
+      "M2_ECOC_DAE"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LDRP3A.shu"
+  },
+  {
+    "id": "18593",
+    "name": "Master",
+    "department": "GAE",
+    "path": [
+      "GAE",
+      "Master"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/M3MLlkWB.shu"
+  },
+  {
+    "id": "7003",
+    "name": "ISIE",
+    "department": "ISIE",
+    "path": [
+      "ISIE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/PnR9yMY8.shu"
+  },
+  {
+    "id": "7398",
+    "name": "3A_ISIE",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "3A_ISIE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35JKXYR.shu"
+  },
+  {
+    "id": "7416",
+    "name": "3A_ISIE_Gr1",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "3A_ISIE",
+      "3A_ISIE_Gr1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/kYkOxGYA.shu"
+  },
+  {
+    "id": "7543",
+    "name": "3A_ISIE_Gr2",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "3A_ISIE",
+      "3A_ISIE_Gr2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/EYlKm43a.shu"
+  },
+  {
+    "id": "19257",
+    "name": "4A_ISIE",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "4A_ISIE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LMm8YA.shu"
+  },
+  {
+    "id": "19263",
+    "name": "4A_ISIE_G1",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "4A_ISIE",
+      "4A_ISIE_G1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPzO1Wv.shu"
+  },
+  {
+    "id": "19264",
+    "name": "4A_ISIE_G2",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "4A_ISIE",
+      "4A_ISIE_G2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPxydYv.shu"
+  },
+  {
+    "id": "12567",
+    "name": "5A_ISIE",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "5A_ISIE"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPDLQYv.shu"
+  },
+  {
+    "id": "13734",
+    "name": "5A_ISIE_option_SI.ET",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "5A_ISIE",
+      "5A_ISIE_option_SI",
+      "ET"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNPwGWv.shu"
+  },
+  {
+    "id": "13632",
+    "name": "5A_ISIE_option_SI.I",
+    "department": "ISIE",
+    "path": [
+      "ISIE",
+      "5A_ISIE",
+      "5A_ISIE_option_SI",
+      "I"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ynAeZ8nw.shu"
+  },
+  {
+    "id": "18804",
+    "name": "Info",
+    "department": "Info",
+    "path": [
+      "Info"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNPOgWv.shu"
+  },
+  {
+    "id": "18805",
+    "name": "3A_Info",
+    "department": "Info",
+    "path": [
+      "Info",
+      "3A_Info"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/mWbRZ6W2.shu"
+  },
+  {
+    "id": "18808",
+    "name": "3A_Info_GrA",
+    "department": "Info",
+    "path": [
+      "Info",
+      "3A_Info",
+      "3A_Info_GrA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YGDXAnJ.shu"
+  },
+  {
+    "id": "18809",
+    "name": "3A_Info_GrB",
+    "department": "Info",
+    "path": [
+      "Info",
+      "3A_Info",
+      "3A_Info_GrB"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPDxwYv.shu"
+  },
+  {
+    "id": "18810",
+    "name": "3A_Info_GrC",
+    "department": "Info",
+    "path": [
+      "Info",
+      "3A_Info",
+      "3A_Info_GrC"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8jpp38.shu"
+  },
+  {
+    "id": "18811",
+    "name": "4A_Info",
+    "department": "Info",
+    "path": [
+      "Info",
+      "4A_Info"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YGD82nJ.shu"
+  },
+  {
+    "id": "18812",
+    "name": "4A_Info_GrA",
+    "department": "Info",
+    "path": [
+      "Info",
+      "4A_Info",
+      "4A_Info_GrA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/m32Z853k.shu"
+  },
+  {
+    "id": "18813",
+    "name": "4A_Info_GrB",
+    "department": "Info",
+    "path": [
+      "Info",
+      "4A_Info",
+      "4A_Info_GrB"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3pXVg3A.shu"
+  },
+  {
+    "id": "18814",
+    "name": "4A_Info_Option 1",
+    "department": "Info",
+    "path": [
+      "Info",
+      "4A_Info",
+      "4A_Info_Option 1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/LW15PMWa.shu"
+  },
+  {
+    "id": "18815",
+    "name": "4A_Info_Option 2",
+    "department": "Info",
+    "path": [
+      "Info",
+      "4A_Info",
+      "4A_Info_Option 2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rY6q1x3z.shu"
+  },
+  {
+    "id": "18816",
+    "name": "4A_Info_Option 3",
+    "department": "Info",
+    "path": [
+      "Info",
+      "4A_Info",
+      "4A_Info_Option 3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VEy4Wb.shu"
+  },
+  {
+    "id": "18817",
+    "name": "5A_Info",
+    "department": "Info",
+    "path": [
+      "Info",
+      "5A_Info"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/2YXDaDYD.shu"
+  },
+  {
+    "id": "12379",
+    "name": "5A_Info",
+    "department": "Info",
+    "path": [
+      "Info",
+      "5A_Info",
+      "5A_Info"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9JbKWP.shu"
+  },
+  {
+    "id": "30991",
+    "name": "5A_Info_CPro_Alternants",
+    "department": "Info",
+    "path": [
+      "Info",
+      "5A_Info",
+      "5A_Info_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3ez0dY5.shu"
+  },
+  {
+    "id": "27416",
+    "name": "Ingénieur Pharmacien",
+    "department": "Info",
+    "path": [
+      "Info",
+      "Ingénieur Pharmacien"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNmyg3v.shu"
+  },
+  {
+    "id": "27417",
+    "name": "Ingénieur Pharmacien Année 3 (semestre 6)",
+    "department": "Info",
+    "path": [
+      "Info",
+      "Ingénieur Pharmacien",
+      "Ingénieur Pharmacien Année 3 (semestre 6)"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LNa2nA.shu"
+  },
+  {
+    "id": "32515",
+    "name": "Ingénieur Pharmacien Année 4",
+    "department": "Info",
+    "path": [
+      "Info",
+      "Ingénieur Pharmacien",
+      "Ingénieur Pharmacien Année 4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPxBdYv.shu"
+  },
+  {
+    "id": "18627",
+    "name": "MCS",
+    "department": "MCS",
+    "path": [
+      "MCS"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmvxlWr.shu"
+  },
+  {
+    "id": "18628",
+    "name": "3A_MCS",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "3A_MCS"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/bWKVZLna.shu"
+  },
+  {
+    "id": "18629",
+    "name": "3A_MCS_Ma",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "3A_MCS",
+      "3A_MCS_Ma"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/qnqZPNWJ.shu"
+  },
+  {
+    "id": "18630",
+    "name": "3A_MCS_M1",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "3A_MCS",
+      "3A_MCS_Ma",
+      "3A_MCS_M1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WOkb6WP.shu"
+  },
+  {
+    "id": "18631",
+    "name": "3A_MCS_M2",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "3A_MCS",
+      "3A_MCS_Ma",
+      "3A_MCS_M2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YrOZBnO.shu"
+  },
+  {
+    "id": "18632",
+    "name": "3A_MCS_Mb",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "3A_MCS",
+      "3A_MCS_Mb"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ynA4G1Yw.shu"
+  },
+  {
+    "id": "18633",
+    "name": "3A_MCS_M3",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "3A_MCS",
+      "3A_MCS_Mb",
+      "3A_MCS_M3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYaMAOYl.shu"
+  },
+  {
+    "id": "18635",
+    "name": "3A_MCS_M4",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "3A_MCS",
+      "3A_MCS_Mb",
+      "3A_MCS_M4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o3JDbmnr.shu"
+  },
+  {
+    "id": "18636",
+    "name": "4A_MCS",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "4A_MCS"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/AWv21QWP.shu"
+  },
+  {
+    "id": "18637",
+    "name": "4A_MCS_Ma",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "4A_MCS",
+      "4A_MCS_Ma"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYazkznl.shu"
+  },
+  {
+    "id": "18639",
+    "name": "4A_MCS_M1",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "4A_MCS",
+      "4A_MCS_Ma",
+      "4A_MCS_M1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/PnRqlMY8.shu"
+  },
+  {
+    "id": "18640",
+    "name": "4A_MCS_M2",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "4A_MCS",
+      "4A_MCS_Ma",
+      "4A_MCS_M2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35q2X3R.shu"
+  },
+  {
+    "id": "18638",
+    "name": "4A_MCS_Mb",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "4A_MCS",
+      "4A_MCS_Mb"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/OnEqNdnr.shu"
+  },
+  {
+    "id": "18641",
+    "name": "4A_MCS_M3",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "4A_MCS",
+      "4A_MCS_Mb",
+      "4A_MCS_M3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/bWKeavYa.shu"
+  },
+  {
+    "id": "18642",
+    "name": "4A_MCS_M4",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "4A_MCS",
+      "4A_MCS_Mb",
+      "4A_MCS_M4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3pXBz3A.shu"
+  },
+  {
+    "id": "18643",
+    "name": "5A_MCS",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPDvDYv.shu"
+  },
+  {
+    "id": "18644",
+    "name": "5A_MCS_Ma",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35qXD3R.shu"
+  },
+  {
+    "id": "18660",
+    "name": "5A_MCS_M1",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rYBqDm3x.shu"
+  },
+  {
+    "id": "18663",
+    "name": "5A_M1_CME",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_CME"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/LW14aZna.shu"
+  },
+  {
+    "id": "18664",
+    "name": "5A_M1_ENR",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_ENR"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/wWx9G039.shu"
+  },
+  {
+    "id": "18665",
+    "name": "5A_M1_FAD",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_FAD"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3poVvWA.shu"
+  },
+  {
+    "id": "18667",
+    "name": "5A_M1_ITR",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_ITR"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9E9DnP.shu"
+  },
+  {
+    "id": "18669",
+    "name": "5A_M1_MEX",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_MEX"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VPy8nb.shu"
+  },
+  {
+    "id": "18670",
+    "name": "5A_M1_MFA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_MFA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/M3MLl9WB.shu"
+  },
+  {
+    "id": "18671",
+    "name": "5A_M1_PML",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_PML"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/PnR9ymY8.shu"
+  },
+  {
+    "id": "18672",
+    "name": "5A_M1_SNU",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_SNU"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPxy5Yv.shu"
+  },
+  {
+    "id": "18673",
+    "name": "5A_M1_USA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M1",
+      "5A_M1_USA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8jp138.shu"
+  },
+  {
+    "id": "18661",
+    "name": "5A_MCS_M2",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/mWb17Xn2.shu"
+  },
+  {
+    "id": "18662",
+    "name": "5A_M2_CME",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_CME"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/MYzMox3Z.shu"
+  },
+  {
+    "id": "18674",
+    "name": "5A_M2_ENR",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_ENR"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/bWKErpYa.shu"
+  },
+  {
+    "id": "18675",
+    "name": "5A_M2_FAD",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_FAD"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/AWvxKgYP.shu"
+  },
+  {
+    "id": "18676",
+    "name": "5A_M2_ITR",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_ITR"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YGEjKWJ.shu"
+  },
+  {
+    "id": "18677",
+    "name": "5A_M2_MEX",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_MEX"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rY6jQwYz.shu"
+  },
+  {
+    "id": "18678",
+    "name": "5A_M2_MFA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_MFA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/zWo6rmnM.shu"
+  },
+  {
+    "id": "18679",
+    "name": "5A_M2_PML",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_PML"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/mWb18On2.shu"
+  },
+  {
+    "id": "18680",
+    "name": "5A_M2_SNU",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_SNU"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYgM6PWJ.shu"
+  },
+  {
+    "id": "18681",
+    "name": "5A_M2_USA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Ma",
+      "5A_MCS_M2",
+      "5A_M2_USA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ZYj8g6WB.shu"
+  },
+  {
+    "id": "18645",
+    "name": "5A_MCS_Mb",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rY6qm63z.shu"
+  },
+  {
+    "id": "18682",
+    "name": "5A_MCS_M3",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WO1jzYP.shu"
+  },
+  {
+    "id": "18684",
+    "name": "5A_M3_CME",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_CME"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/2YXzLjWD.shu"
+  },
+  {
+    "id": "18685",
+    "name": "5A_M3_ENR",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_ENR"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQpXmn6.shu"
+  },
+  {
+    "id": "18686",
+    "name": "5A_M3_FAD",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_FAD"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YrNJAYO.shu"
+  },
+  {
+    "id": "18687",
+    "name": "5A_M3_ITR",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_ITR"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYamPKYl.shu"
+  },
+  {
+    "id": "18688",
+    "name": "5A_M3_MEX",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_MEX"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/EYlKO83a.shu"
+  },
+  {
+    "id": "18689",
+    "name": "5A_M3_MFA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_MFA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o3JEGrWr.shu"
+  },
+  {
+    "id": "18690",
+    "name": "5A_M3_PML",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_PML"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rYBEVm3x.shu"
+  },
+  {
+    "id": "18691",
+    "name": "5A_M3_SNU",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_SNU"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/83DERpYx.shu"
+  },
+  {
+    "id": "18692",
+    "name": "5A_M3_USA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M3",
+      "5A_M3_USA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/qnqblBWJ.shu"
+  },
+  {
+    "id": "18683",
+    "name": "5A_MCS_M4",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/m32jg23k.shu"
+  },
+  {
+    "id": "18693",
+    "name": "5A_M4_CME",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_CME"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53yV9lYj.shu"
+  },
+  {
+    "id": "18694",
+    "name": "5A_M4_ENR",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_ENR"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3dpKG3e.shu"
+  },
+  {
+    "id": "18695",
+    "name": "5A_M4_FAD",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_FAD"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53wpxrYy.shu"
+  },
+  {
+    "id": "18696",
+    "name": "5A_M4_ITR",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_ITR"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/Xn0ZoZ37.shu"
+  },
+  {
+    "id": "18697",
+    "name": "5A_M4_MEX",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_MEX"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35kXenR.shu"
+  },
+  {
+    "id": "18698",
+    "name": "5A_M4_MFA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_MFA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KW75kAYM.shu"
+  },
+  {
+    "id": "18699",
+    "name": "5A_M4_PML",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_PML"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ynAE9bnw.shu"
+  },
+  {
+    "id": "18700",
+    "name": "5A_M4_SNU",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_SNU"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/L3Zv1o3J.shu"
+  },
+  {
+    "id": "18701",
+    "name": "5A_M4_USA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS",
+      "5A_MCS_Mb",
+      "5A_MCS_M4",
+      "5A_M4_USA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3e9vd35.shu"
+  },
+  {
+    "id": "18722",
+    "name": "5A_MCS_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmyVanr.shu"
+  },
+  {
+    "id": "18724",
+    "name": "5A_MCS_Ma_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rY6qXe3z.shu"
+  },
+  {
+    "id": "18726",
+    "name": "5A_MCS_M1_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8j2038.shu"
+  },
+  {
+    "id": "18730",
+    "name": "5A_M1_CME_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_CME_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/134dO13k.shu"
+  },
+  {
+    "id": "18732",
+    "name": "5A_M1_ENR_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_ENR_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/OnEEPdnr.shu"
+  },
+  {
+    "id": "18733",
+    "name": "5A_M1_FAD_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_FAD_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/kYkzjm3A.shu"
+  },
+  {
+    "id": "18734",
+    "name": "5A_M1_ITR_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_ITR_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNmgg3v.shu"
+  },
+  {
+    "id": "18735",
+    "name": "5A_M1_MEX_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_MEX_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LNo2nA.shu"
+  },
+  {
+    "id": "18736",
+    "name": "5A_M1_MFA_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_MFA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmvXlWr.shu"
+  },
+  {
+    "id": "18737",
+    "name": "5A_M1_PML_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_PML_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/LW14bZna.shu"
+  },
+  {
+    "id": "18738",
+    "name": "5A_M1_SNU_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_SNU_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/wWx9p039.shu"
+  },
+  {
+    "id": "18739",
+    "name": "5A_M1_USA_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M1_CPro_Alternants",
+      "5A_M1_USA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3poavWA.shu"
+  },
+  {
+    "id": "18728",
+    "name": "5A_MCS_M2_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQp0pn6.shu"
+  },
+  {
+    "id": "18740",
+    "name": "5A_M2_CME_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_CME_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9ElDnP.shu"
+  },
+  {
+    "id": "18741",
+    "name": "5A_M2_ENR_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_ENR_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VPJ8nb.shu"
+  },
+  {
+    "id": "18742",
+    "name": "5A_M2_FAD_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_FAD_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/M3MLb9WB.shu"
+  },
+  {
+    "id": "18743",
+    "name": "5A_M2_ITR_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_ITR_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/PnR9QmY8.shu"
+  },
+  {
+    "id": "18744",
+    "name": "5A_M2_MEX_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_MEX_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPxO5Yv.shu"
+  },
+  {
+    "id": "18745",
+    "name": "5A_M2_MFA_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_MFA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8ja138.shu"
+  },
+  {
+    "id": "18746",
+    "name": "5A_M2_PML_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_PML_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/MYzMVx3Z.shu"
+  },
+  {
+    "id": "18747",
+    "name": "5A_M2_SNU_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_SNU_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/bWKE6pYa.shu"
+  },
+  {
+    "id": "18748",
+    "name": "5A_M2_USA_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Ma_CPro_Alternants",
+      "5A_MCS_M2_CPro_Alternants",
+      "5A_M2_USA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/AWvx1gYP.shu"
+  },
+  {
+    "id": "18723",
+    "name": "5A_MCS_Mb_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YGEzKWJ.shu"
+  },
+  {
+    "id": "18725",
+    "name": "5A_MCS_M3_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rY6jzwYz.shu"
+  },
+  {
+    "id": "18749",
+    "name": "5A_M3_CME_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_CME_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/zWo68mnM.shu"
+  },
+  {
+    "id": "18750",
+    "name": "5A_M3_ENR_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_ENR_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/mWb12On2.shu"
+  },
+  {
+    "id": "18751",
+    "name": "5A_M3_FAD_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_FAD_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYgM1PWJ.shu"
+  },
+  {
+    "id": "18752",
+    "name": "5A_M3_ITR_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_ITR_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ZYj896WB.shu"
+  },
+  {
+    "id": "18753",
+    "name": "5A_M3_MEX_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_MEX_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WO12zYP.shu"
+  },
+  {
+    "id": "18754",
+    "name": "5A_M3_MFA_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_MFA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/2YXzEjWD.shu"
+  },
+  {
+    "id": "18755",
+    "name": "5A_M3_PML_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_PML_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQp2mn6.shu"
+  },
+  {
+    "id": "18756",
+    "name": "5A_M3_SNU_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_SNU_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YrNvAYO.shu"
+  },
+  {
+    "id": "18757",
+    "name": "5A_M3_USA_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M3_CPro_Alternants",
+      "5A_M3_USA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYam2KYl.shu"
+  },
+  {
+    "id": "18729",
+    "name": "5A_MCS_M4_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/EYlKM83a.shu"
+  },
+  {
+    "id": "18758",
+    "name": "5A_M4_CME_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_CME_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o3JE7rWr.shu"
+  },
+  {
+    "id": "18759",
+    "name": "5A_M4_ENR_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_ENR_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rYBErm3x.shu"
+  },
+  {
+    "id": "18760",
+    "name": "5A_M4_FAD_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_FAD_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/83DElpYx.shu"
+  },
+  {
+    "id": "18761",
+    "name": "5A_M4_ITR_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_ITR_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/qnqbKBWJ.shu"
+  },
+  {
+    "id": "18762",
+    "name": "5A_M4_MEX_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_MEX_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/m32jM23k.shu"
+  },
+  {
+    "id": "18763",
+    "name": "5A_M4_MFA_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_MFA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53yVOlYj.shu"
+  },
+  {
+    "id": "18764",
+    "name": "5A_M4_PML_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_PML_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3dpNG3e.shu"
+  },
+  {
+    "id": "18765",
+    "name": "5A_M4_SNU_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_SNU_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53wpgrYy.shu"
+  },
+  {
+    "id": "18766",
+    "name": "5A_M4_USA_CPro_Alternants",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "5A_MCS_CPro_Alternants",
+      "5A_MCS_Mb_CPro_Alternants",
+      "5A_MCS_M4_CPro_Alternants",
+      "5A_M4_USA_CPro_Alternants"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/Xn0Z9Z37.shu"
+  },
+  {
+    "id": "18720",
+    "name": "Master",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "Master"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LD9d3A.shu"
+  },
+  {
+    "id": "18721",
+    "name": "Master Mécanique",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "Master",
+      "Master Mécanique"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35kL1nR.shu"
+  },
+  {
+    "id": "15577",
+    "name": "Master méca_CME",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "Master",
+      "Master Mécanique",
+      "Master méca_CME"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35k8enR.shu"
+  },
+  {
+    "id": "10784",
+    "name": "Master méca_FAD",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "Master",
+      "Master Mécanique",
+      "Master méca_FAD"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KW75KAYM.shu"
+  },
+  {
+    "id": "26086",
+    "name": "Master méca_MFA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "Master",
+      "Master Mécanique",
+      "Master méca_MFA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ynAEQbnw.shu"
+  },
+  {
+    "id": "15228",
+    "name": "Master méca_USA",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "Master",
+      "Master Mécanique",
+      "Master méca_USA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o3JEV0Wr.shu"
+  },
+  {
+    "id": "19626",
+    "name": "Master mécanique",
+    "department": "MCS",
+    "path": [
+      "MCS",
+      "Master",
+      "Master Mécanique",
+      "Master mécanique"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/L3Zv2o3J.shu"
+  },
+  {
+    "id": "18650",
+    "name": "MMA",
+    "department": "MMA",
+    "path": [
+      "MMA"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/L3ZLr5nJ.shu"
+  },
+  {
+    "id": "18651",
+    "name": "3A_MMA",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "3A_MMA"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VEm4Wb.shu"
+  },
+  {
+    "id": "18653",
+    "name": "3A_MMA_Gr1",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "3A_MMA",
+      "3A_MMA_Gr1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35qdD3R.shu"
+  },
+  {
+    "id": "18654",
+    "name": "3A_MMA_Gr2",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "3A_MMA",
+      "3A_MMA_Gr2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNDgkWv.shu"
+  },
+  {
+    "id": "34998",
+    "name": "3A_MMA_GrA",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "3A_MMA",
+      "3A_MMA_GrA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3e9Ld35.shu"
+  },
+  {
+    "id": "34999",
+    "name": "3A_MMA_GrB",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "3A_MMA",
+      "3A_MMA_GrB"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/134dP13k.shu"
+  },
+  {
+    "id": "18656",
+    "name": "3A_MMA_GrC",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "3A_MMA",
+      "3A_MMA_GrC"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmvbOWr.shu"
+  },
+  {
+    "id": "18657",
+    "name": "4A_MMA",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "4A_MMA"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/qnqZAoWJ.shu"
+  },
+  {
+    "id": "18659",
+    "name": "4A_MMA_Gr1",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "4A_MMA",
+      "4A_MMA_Gr1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/83DNXwnx.shu"
+  },
+  {
+    "id": "18658",
+    "name": "4A_MMA_Gr2",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "4A_MMA",
+      "4A_MMA_Gr2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LM5EYA.shu"
+  },
+  {
+    "id": "19260",
+    "name": "4A_MMA_Gr3",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "4A_MMA",
+      "4A_MMA_Gr3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/OnEEJdnr.shu"
+  },
+  {
+    "id": "18702",
+    "name": "5A_MMA",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/EYl78l3a.shu"
+  },
+  {
+    "id": "18703",
+    "name": "5A_MMA_Gr1",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr1"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VEzmWb.shu"
+  },
+  {
+    "id": "18704",
+    "name": "5A_MMA_Gr1",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr1",
+      "5A_MMA_Gr1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/kYkzVm3A.shu"
+  },
+  {
+    "id": "18705",
+    "name": "5A_MMA_Gr1_Opt1_USA",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr1",
+      "5A_MMA_Gr1_Opt1_USA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNm2g3v.shu"
+  },
+  {
+    "id": "18708",
+    "name": "5A_MMA_Gr1_Opt2_CME",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr1",
+      "5A_MMA_Gr1_Opt2_CME"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LN22nA.shu"
+  },
+  {
+    "id": "18709",
+    "name": "5A_MMA_Gr1_Opt2_RSPMP",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr1",
+      "5A_MMA_Gr1_Opt2_RSPMP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmvRlWr.shu"
+  },
+  {
+    "id": "18710",
+    "name": "5A_MMA_Gr1_Opt3_FAD",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr1",
+      "5A_MMA_Gr1_Opt3_FAD"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/LW14VZna.shu"
+  },
+  {
+    "id": "18711",
+    "name": "5A_MMA_Gr2",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr2"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/wWx9j039.shu"
+  },
+  {
+    "id": "18712",
+    "name": "5A_MMA_Gr2",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr2",
+      "5A_MMA_Gr2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3pozvWA.shu"
+  },
+  {
+    "id": "18714",
+    "name": "5A_MMA_Gr2_Opt1_FAD",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr2",
+      "5A_MMA_Gr2_Opt1_FAD"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9EGDnP.shu"
+  },
+  {
+    "id": "18713",
+    "name": "5A_MMA_Gr2_Opt1_USA",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr2",
+      "5A_MMA_Gr2_Opt1_USA"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VP28nb.shu"
+  },
+  {
+    "id": "18715",
+    "name": "5A_MMA_Gr3",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr3"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/M3MLy9WB.shu"
+  },
+  {
+    "id": "18718",
+    "name": "5A_MMA_Gr3",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr3",
+      "5A_MMA_Gr3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/PnR92mY8.shu"
+  },
+  {
+    "id": "18716",
+    "name": "5A_MMA_Gr4",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr4"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPxk5Yv.shu"
+  },
+  {
+    "id": "18717",
+    "name": "5A_MMA_Gr3",
+    "department": "MMA",
+    "path": [
+      "MMA",
+      "5A_MMA",
+      "5A_MMA_Gr4",
+      "5A_MMA_Gr3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8jv138.shu"
+  },
+  {
+    "id": "19479",
+    "name": "ORA",
+    "department": "ORA",
+    "path": [
+      "ORA"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNm2N3v.shu"
+  },
+  {
+    "id": "19480",
+    "name": "ORA Semestre 1",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 1"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LN29nA.shu"
+  },
+  {
+    "id": "19481",
+    "name": "ORA Sem1",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 1",
+      "ORA Sem1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/bWKeyyYa.shu"
+  },
+  {
+    "id": "34682",
+    "name": "ORA Suivi S1 Li Wen ALQUIER",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 1",
+      "ORA Suivi S1 Li Wen ALQUIER"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/XnmvRPWr.shu"
+  },
+  {
+    "id": "13506",
+    "name": "ORA Suivi S1 Scott ONAK",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 1",
+      "ORA Suivi S1 Scott ONAK"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/LW14Vzna.shu"
+  },
+  {
+    "id": "24350",
+    "name": "ORA Semestre 2",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 2"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/wWx9V239.shu"
+  },
+  {
+    "id": "26690",
+    "name": "ORA Sem2",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 2",
+      "ORA Sem2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3poDGWA.shu"
+  },
+  {
+    "id": "27382",
+    "name": "ORA Suivi S2 Ann SIMONET",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 2",
+      "ORA Suivi S2 Ann SIMONET"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9EZRnP.shu"
+  },
+  {
+    "id": "27388",
+    "name": "ORA Suivi S2 Emma McMULLAN",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 2",
+      "ORA Suivi S2 Emma McMULLAN"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VP1mnb.shu"
+  },
+  {
+    "id": "27384",
+    "name": "ORA Suivi S2 Liwen ALQUIER",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 2",
+      "ORA Suivi S2 Liwen ALQUIER"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/M3MLe8WB.shu"
+  },
+  {
+    "id": "27386",
+    "name": "ORA Suivi S2 Maud CLOUET",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 2",
+      "ORA Suivi S2 Maud CLOUET"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/PnR9ZGY8.shu"
+  },
+  {
+    "id": "27387",
+    "name": "ORA Suivi S2 Soledad SAA GERBIER",
+    "department": "ORA",
+    "path": [
+      "ORA",
+      "ORA Semestre 2",
+      "ORA Suivi S2 Soledad SAA GERBIER"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPxZ0Yv.shu"
+  },
+  {
+    "id": "18474",
+    "name": "Peip",
+    "department": "Peip",
+    "path": [
+      "Peip"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8jZk38.shu"
+  },
+  {
+    "id": "18382",
+    "name": "Peip1 Année",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYNDzeWv.shu"
+  },
+  {
+    "id": "18383",
+    "name": "Anglais",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Anglais"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9qVRnP.shu"
+  },
+  {
+    "id": "18384",
+    "name": "G1 Angl S1",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Anglais",
+      "G1 Angl S1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/Xn05GNW7.shu"
+  },
+  {
+    "id": "18386",
+    "name": "G2  Angl S1",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Anglais",
+      "G2  Angl S1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/wWxkL0n9.shu"
+  },
+  {
+    "id": "18387",
+    "name": "G3  Angl S1",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Anglais",
+      "G3  Angl S1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rYBqwV3x.shu"
+  },
+  {
+    "id": "18388",
+    "name": "G4  Angl S1",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Anglais",
+      "G4  Angl S1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/mWbKmL32.shu"
+  },
+  {
+    "id": "18389",
+    "name": "G5  Angl S1",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Anglais",
+      "G5  Angl S1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQDjMn6.shu"
+  },
+  {
+    "id": "18390",
+    "name": "G6  Angl S1",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Anglais",
+      "G6  Angl S1"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/LW15ELWa.shu"
+  },
+  {
+    "id": "18478",
+    "name": "Groupes",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KW75plYM.shu"
+  },
+  {
+    "id": "31136",
+    "name": "Gp1 TD",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp1 TD"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LDRE3A.shu"
+  },
+  {
+    "id": "31137",
+    "name": "Gp1a TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp1 TD",
+      "Gp1a TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3d8jV3e.shu"
+  },
+  {
+    "id": "31139",
+    "name": "Gp1b TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp1 TD",
+      "Gp1b TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LNDEnA.shu"
+  },
+  {
+    "id": "31140",
+    "name": "Gp2 TD",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp2 TD"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/qnqZRZWJ.shu"
+  },
+  {
+    "id": "31141",
+    "name": "Gp2a TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp2 TD",
+      "Gp2a TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LNwlnA.shu"
+  },
+  {
+    "id": "31142",
+    "name": "Gp2b TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp2 TD",
+      "Gp2b TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/2YXDw8YD.shu"
+  },
+  {
+    "id": "31143",
+    "name": "Gp3 TD",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp3 TD"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o3JDvQnr.shu"
+  },
+  {
+    "id": "31144",
+    "name": "Gp3a TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp3 TD",
+      "Gp3a TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/LW15d2Wa.shu"
+  },
+  {
+    "id": "31145",
+    "name": "Gp3b TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp3 TD",
+      "Gp3b TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/MYzMR43Z.shu"
+  },
+  {
+    "id": "31146",
+    "name": "Gp4 TD",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp4 TD"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/m32ZQR3k.shu"
+  },
+  {
+    "id": "31147",
+    "name": "Gp4a TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp4 TD",
+      "Gp4a TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3pXNz3A.shu"
+  },
+  {
+    "id": "31148",
+    "name": "Gp4b TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp4 TD",
+      "Gp4b TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/V3LNXPnA.shu"
+  },
+  {
+    "id": "31149",
+    "name": "Gp5 TD",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp5 TD"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o3JDyQnr.shu"
+  },
+  {
+    "id": "31150",
+    "name": "Gp5a TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp5 TD",
+      "Gp5a TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ZYj8AmWB.shu"
+  },
+  {
+    "id": "31151",
+    "name": "Gp5b TP",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 Année",
+      "Groupes",
+      "Gp5 TD",
+      "Gp5b TP"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rYBqd23x.shu"
+  },
+  {
+    "id": "18475",
+    "name": "Peip1 S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/bWKe9pYa.shu"
+  },
+  {
+    "id": "22072",
+    "name": "Anglais S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Anglais S2"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/bWKEZvYa.shu"
+  },
+  {
+    "id": "22085",
+    "name": "G1 Angl S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Anglais S2",
+      "G1 Angl S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/AWvxpoYP.shu"
+  },
+  {
+    "id": "22086",
+    "name": "G2 Angl S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Anglais S2",
+      "G2 Angl S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YGEZAWJ.shu"
+  },
+  {
+    "id": "22087",
+    "name": "G3 Angl S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Anglais S2",
+      "G3 Angl S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rY6jEmYz.shu"
+  },
+  {
+    "id": "22088",
+    "name": "G4 Angl S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Anglais S2",
+      "G4 Angl S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/zWo6BonM.shu"
+  },
+  {
+    "id": "22089",
+    "name": "G5 Angl S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Anglais S2",
+      "G5 Angl S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/mWb1Gqn2.shu"
+  },
+  {
+    "id": "22090",
+    "name": "G6 Angl S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Anglais S2",
+      "G6 Angl S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/KYgMjDWJ.shu"
+  },
+  {
+    "id": "22117",
+    "name": "Groupes",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Groupes"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ZYj8QpWB.shu"
+  },
+  {
+    "id": "22120",
+    "name": "Gp1 TD S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Groupes",
+      "Gp1 TD S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WO1Z8YP.shu"
+  },
+  {
+    "id": "22118",
+    "name": "Gp2 TD S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Groupes",
+      "Gp2 TD S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/2YXzpDWD.shu"
+  },
+  {
+    "id": "22121",
+    "name": "Gp3 TD S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Groupes",
+      "Gp3 TD S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9WQpZpn6.shu"
+  },
+  {
+    "id": "22122",
+    "name": "Gp4 TD S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Groupes",
+      "Gp4 TD S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YrNLrYO.shu"
+  },
+  {
+    "id": "22119",
+    "name": "Gp5 TD S2",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip1 S2",
+      "Groupes",
+      "Gp5 TD S2"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/NYamv8Yl.shu"
+  },
+  {
+    "id": "18476",
+    "name": "Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/5YGDmKnJ.shu"
+  },
+  {
+    "id": "18505",
+    "name": "Anglais / Info S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Anglais / Info S3"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/EYlKa43a.shu"
+  },
+  {
+    "id": "18506",
+    "name": "G1 Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Anglais / Info S3",
+      "G1 Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPDB0Yv.shu"
+  },
+  {
+    "id": "18507",
+    "name": "G2 Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Anglais / Info S3",
+      "G2 Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/m326O23k.shu"
+  },
+  {
+    "id": "18508",
+    "name": "G3 Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Anglais / Info S3",
+      "G3 Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/v3VEqmWb.shu"
+  },
+  {
+    "id": "18509",
+    "name": "G4 Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Anglais / Info S3",
+      "G4 Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/6YPzbEWv.shu"
+  },
+  {
+    "id": "18510",
+    "name": "G5 Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Anglais / Info S3",
+      "G5 Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/1345qgYk.shu"
+  },
+  {
+    "id": "18511",
+    "name": "G6 Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Anglais / Info S3",
+      "G6 Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o35qDV3R.shu"
+  },
+  {
+    "id": "18622",
+    "name": "Options S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/o3JEZLWr.shu"
+  },
+  {
+    "id": "19394",
+    "name": "A1 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "A1 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/83DNZpnx.shu"
+  },
+  {
+    "id": "19395",
+    "name": "A2 Option Peip 2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "A2 Option Peip 2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8qM0W8.shu"
+  },
+  {
+    "id": "19162",
+    "name": "E1 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "E1 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/pn8EB8W8.shu"
+  },
+  {
+    "id": "19163",
+    "name": "E2 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "E2 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/E3ezMkY5.shu"
+  },
+  {
+    "id": "18623",
+    "name": "I1 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "I1 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/MYzald3Z.shu"
+  },
+  {
+    "id": "18624",
+    "name": "I2 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "I2 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/bWKekvYa.shu"
+  },
+  {
+    "id": "19168",
+    "name": "M1 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "M1 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3dGqGWe.shu"
+  },
+  {
+    "id": "19173",
+    "name": "M2 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "M2 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/EYl7XJ3a.shu"
+  },
+  {
+    "id": "19169",
+    "name": "M3 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "M3 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/9n9qyRnP.shu"
+  },
+  {
+    "id": "19174",
+    "name": "M4 Option Peip2 S3",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S3",
+      "Options S3",
+      "M4 Option Peip2 S3"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/1345xRYk.shu"
+  },
+  {
+    "id": "18477",
+    "name": "Peip2 S4",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S4"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/rYBEZ63x.shu"
+  },
+  {
+    "id": "22091",
+    "name": "Anglais S4",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S4",
+      "Anglais S4"
+    ],
+    "isLeaf": false,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/83DE4gYx.shu"
+  },
+  {
+    "id": "22107",
+    "name": "G1 Peip2 S4",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S4",
+      "Anglais S4",
+      "G1 Peip2 S4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/qnqbNXWJ.shu"
+  },
+  {
+    "id": "22108",
+    "name": "G2 Peip2 S4",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S4",
+      "Anglais S4",
+      "G2 Peip2 S4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/m32jJl3k.shu"
+  },
+  {
+    "id": "22109",
+    "name": "G3 Peip2 S4",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S4",
+      "Anglais S4",
+      "G3 Peip2 S4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/ZYj8wdWB.shu"
+  },
+  {
+    "id": "22110",
+    "name": "G4 Peip2 S4",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S4",
+      "Anglais S4",
+      "G4 Peip2 S4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53yVM9Yj.shu"
+  },
+  {
+    "id": "22111",
+    "name": "G5 Peip2 S4",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S4",
+      "Anglais S4",
+      "G5 Peip2 S4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/x3dpoN3e.shu"
+  },
+  {
+    "id": "22112",
+    "name": "G6 Peip2 S4",
+    "department": "Peip",
+    "path": [
+      "Peip",
+      "Peip2 S4",
+      "Anglais S4",
+      "G6 Peip2 S4"
+    ],
+    "isLeaf": true,
+    "icsUrl": "https://ade.univ-tours.fr/jsp/custom/modules/plannings/53wp99Yy.shu"
+  }
+]

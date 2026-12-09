@@ -1,4 +1,4 @@
-import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback, useEffect } from 'react';
 import {
   View,
   Text,
@@ -6,7 +6,9 @@ import {
   ScrollView,
   RefreshControl,
   ActivityIndicator,
+  Modal,
   TouchableOpacity,
+  Platform,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
@@ -29,6 +31,59 @@ import { COURSE_TYPE_COLORS, COURSE_TYPE_LABELS } from '../constants/courseStyle
 import ZimbraUnreadButton from '../components/ZimbraUnreadButton';
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 
+
+interface WeatherData {
+  forecastDate: string;
+  temperatureLow: number;
+  temperatureHigh: number;
+  weatherCode: number;
+  windSpeed: number;
+}
+
+let cachedWeather: WeatherData | null = null;
+let cachedWeatherAt = 0;
+
+function getParisClock(now = new Date()) {
+  const parts = new Intl.DateTimeFormat('fr-FR', {
+    timeZone: 'Europe/Paris',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hourCycle: 'h23',
+  }).formatToParts(now);
+  return {
+    hour: Number(parts.find((part) => part.type === 'hour')?.value ?? 0),
+    minute: Number(parts.find((part) => part.type === 'minute')?.value ?? 0),
+    second: Number(parts.find((part) => part.type === 'second')?.value ?? 0),
+  };
+}
+
+function getParisDate(offsetDays = 0, now = new Date()) {
+  const parts = new Intl.DateTimeFormat('fr-FR', {
+    timeZone: 'Europe/Paris',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(now);
+  const year = Number(parts.find((part) => part.type === 'year')?.value);
+  const month = Number(parts.find((part) => part.type === 'month')?.value);
+  const day = Number(parts.find((part) => part.type === 'day')?.value);
+  return new Date(Date.UTC(year, month - 1, day + offsetDays)).toISOString().slice(0, 10);
+}
+
+function getWeatherSummary(weather: WeatherData) {
+  if ([51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99].includes(weather.weatherCode)) {
+    return { label: 'Pluvieux', icon: 'opacity' as const };
+  }
+  if ([71, 73, 75, 77, 85, 86].includes(weather.weatherCode)) {
+    return { label: 'Neigeux', icon: 'cloud' as const };
+  }
+  if (weather.windSpeed >= 30) return { label: 'Venteux', icon: 'air' as const };
+  if (weather.weatherCode === 0 || weather.weatherCode === 1) {
+    return { label: 'Beau temps', icon: 'wb-sunny' as const };
+  }
+  return { label: 'Nuageux', icon: 'cloud' as const };
+}
 
 
 
@@ -99,14 +154,103 @@ export default function TodayScreen({ onOpenOnboarding }: TodayScreenProps) {
   const colors = useThemeColors();
   const styles = createStyles(colors);
   const navigation = useNavigation<any>();
+  const [showInstallGuide, setShowInstallGuide] = useState(() => {
+    if (Platform.OS !== 'web' || typeof window === 'undefined') return false;
+
+    const isInstalled = window.matchMedia('(display-mode: standalone)').matches ||
+      (navigator as Navigator & { standalone?: boolean }).standalone === true;
+    if (isInstalled) return false;
+
+    try {
+      return window.localStorage.getItem('polyapp-install-guide-dismissed') !== 'true';
+    } catch {
+      return true;
+    }
+  });
   const [courses, setCourses] = useState<CourseEvent[]>([]);
   const [tasks, setTasks] = useState<StudentTask[]>([]);
   const [favRu, setFavRu] = useState<CampusRestaurant | null>(null);
 
   const [userName, setUserName] = useState<string>('');
+  const [weather, setWeather] = useState<WeatherData | null>(cachedWeather);
+  const [weatherErrorDate, setWeatherErrorDate] = useState<string | null>(null);
+  const [showTomorrowWeather, setShowTomorrowWeather] = useState(() => getParisClock().hour >= 20);
 
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
+
+  useEffect(() => {
+    let timeout: ReturnType<typeof setTimeout>;
+    const scheduleNextSwitch = () => {
+      const now = new Date();
+      const { hour, minute, second } = getParisClock(now);
+      const nextSwitchHour = hour < 20 ? 20 : 24;
+      const delay = Math.max(
+        1000,
+        ((nextSwitchHour - hour) * 3600 - minute * 60 - second) * 1000 - now.getMilliseconds() + 100,
+      );
+      timeout = setTimeout(() => {
+        setShowTomorrowWeather(getParisClock().hour >= 20);
+        scheduleNextSwitch();
+      }, delay);
+    };
+
+    scheduleNextSwitch();
+    return () => clearTimeout(timeout);
+  }, []);
+
+  const targetForecastDate = getParisDate(showTomorrowWeather ? 1 : 0);
+  const displayedWeather = weather?.forecastDate === targetForecastDate ? weather : null;
+  const weatherUnavailable = weatherErrorDate === targetForecastDate;
+
+  useEffect(() => {
+    if (
+      cachedWeather?.forecastDate === targetForecastDate &&
+      Date.now() - cachedWeatherAt < 30 * 60 * 1000
+    ) {
+      return;
+    }
+
+    const controller = new AbortController();
+    let isActive = true;
+    const timeout = setTimeout(() => controller.abort(), 8000);
+
+    fetch('https://api.open-meteo.com/v1/forecast?latitude=47.3941&longitude=0.6848&daily=temperature_2m_min,temperature_2m_max,weather_code,wind_speed_10m_max&forecast_days=2&timezone=Europe%2FParis', {
+      signal: controller.signal,
+    })
+      .then((response) => {
+        if (!response.ok) throw new Error('Météo indisponible');
+        return response.json();
+      })
+      .then((data) => {
+        const daily = data.daily;
+        const dayIndex = daily.time.indexOf(targetForecastDate);
+        if (dayIndex < 0) throw new Error('Prévision indisponible');
+        const nextWeather = {
+          forecastDate: targetForecastDate,
+          temperatureLow: Math.round(daily.temperature_2m_min[dayIndex]),
+          temperatureHigh: Math.round(daily.temperature_2m_max[dayIndex]),
+          weatherCode: daily.weather_code[dayIndex],
+          windSpeed: daily.wind_speed_10m_max[dayIndex],
+        };
+        cachedWeather = nextWeather;
+        cachedWeatherAt = Date.now();
+        if (isActive) {
+          setWeather(nextWeather);
+          setWeatherErrorDate(null);
+        }
+      })
+      .catch(() => {
+        if (isActive) setWeatherErrorDate(targetForecastDate);
+      })
+      .finally(() => clearTimeout(timeout));
+
+    return () => {
+      isActive = false;
+      clearTimeout(timeout);
+      controller.abort();
+    };
+  }, [targetForecastDate]);
 
   const loadData = useCallback(async () => {
     const savedName = await getUserName();
@@ -152,6 +296,14 @@ export default function TodayScreen({ onOpenOnboarding }: TodayScreenProps) {
 
   const upcomingExams = upcomingCourses.filter((c) => c.type === 'EXAM').slice(0, 3);
 
+  const dismissInstallGuide = () => {
+    setShowInstallGuide(false);
+    if (Platform.OS !== 'web' || typeof window === 'undefined') return;
+    try {
+      window.localStorage.setItem('polyapp-install-guide-dismissed', 'true');
+    } catch {}
+  };
+
   return (
     <SafeAreaView edges={['top']} style={[styles.container, { backgroundColor: colors.background }]}>
       <ScrollView
@@ -187,6 +339,51 @@ export default function TodayScreen({ onOpenOnboarding }: TodayScreenProps) {
             <Ionicons name="settings-outline" size={22} color={colors.textSecondary} />
           </TouchableOpacity>
         </View>
+        </View>
+
+        <View style={styles.weatherSection}>
+          <View style={styles.weatherHeading}>
+            <Text style={styles.weatherTitle}>Météo</Text>
+            <Text style={styles.weatherDayLabel}>
+              {showTomorrowWeather ? 'Demain' : "Aujourd'hui"}
+            </Text>
+          </View>
+          <View
+            style={styles.weatherBanner}
+            accessibilityRole="summary"
+            accessibilityLabel={displayedWeather
+              ? `Prévision météo à Tours pour ${showTomorrowWeather ? 'demain' : "aujourd'hui"} : ${getWeatherSummary(displayedWeather).label}, minimum ${displayedWeather.temperatureLow}, maximum ${displayedWeather.temperatureHigh} degrés`
+              : `Météo à Tours : ${weatherUnavailable ? 'indisponible' : 'chargement'}`}
+          >
+            <View style={styles.weatherIconWrap}>
+              <MaterialIcons
+                name={displayedWeather ? getWeatherSummary(displayedWeather).icon : 'wb-cloudy'}
+                size={28}
+                color={colors.primary}
+              />
+            </View>
+            <View style={styles.weatherSummary}>
+              <Text style={styles.weatherLocation}>Tours</Text>
+              <Text style={styles.weatherCondition} numberOfLines={1}>
+                {displayedWeather ? getWeatherSummary(displayedWeather).label : weatherUnavailable ? 'Indisponible' : 'Chargement…'}
+              </Text>
+            </View>
+            <View style={styles.weatherTemperatures}>
+              <View style={styles.weatherTemperatureColumn}>
+                <Text style={styles.weatherTemperatureLabel}>MIN</Text>
+                <Text style={styles.weatherTemperatureLow}>
+                  {displayedWeather ? `${displayedWeather.temperatureLow}°` : '—'}
+                </Text>
+              </View>
+              <View style={styles.weatherTemperatureDivider} />
+              <View style={styles.weatherTemperatureColumn}>
+                <Text style={styles.weatherTemperatureLabel}>MAX</Text>
+                <Text style={styles.weatherTemperatureHigh}>
+                  {displayedWeather ? `${displayedWeather.temperatureHigh}°` : '—'}
+                </Text>
+              </View>
+            </View>
+          </View>
         </View>
 
         {loading ? (
@@ -274,7 +471,7 @@ export default function TodayScreen({ onOpenOnboarding }: TodayScreenProps) {
                     <Text style={styles.restaurantName} numberOfLines={1}>{favRu.name}</Text>
                     <Text style={styles.restaurantHours} numberOfLines={1}>{favRu.hoursLabel}</Text>
                   </View>
-                  <Ionicons name="chevron-forward" size={18} color={colors.textMuted} />
+                  <Ionicons name="chevron-forward" size={18} color={colors.primary} />
                 </TouchableOpacity>
               </>
             ) : null}
@@ -327,6 +524,55 @@ export default function TodayScreen({ onOpenOnboarding }: TodayScreenProps) {
         )}
       </ScrollView>
 
+      <Modal
+        visible={showInstallGuide}
+        transparent
+        animationType="fade"
+        onRequestClose={dismissInstallGuide}
+      >
+        <View style={styles.installModalBackdrop}>
+          <View style={styles.installModal} accessibilityViewIsModal>
+            <View style={styles.installModalHeader}>
+              <View style={styles.installModalIcon}>
+                <Ionicons name="phone-portrait-outline" size={23} color={colors.primary} />
+              </View>
+              <TouchableOpacity
+                style={styles.installModalClose}
+                onPress={dismissInstallGuide}
+                accessibilityRole="button"
+                accessibilityLabel="Fermer le tutoriel"
+              >
+                <Ionicons name="close" size={21} color={colors.textSecondary} />
+              </TouchableOpacity>
+            </View>
+            <Text style={styles.installModalTitle}>Ajouter PolyApp à l’écran d’accueil</Text>
+            <Text style={styles.installModalDescription}>
+              Retrouve ton planning plus rapidement en ajoutant un raccourci sur ton téléphone.
+            </Text>
+            <View style={styles.installSteps}>
+              <View style={styles.installStep}>
+                <View style={styles.installStepNumber}><Text style={styles.installStepNumberText}>1</Text></View>
+                <Text style={styles.installStepText}>Appuie sur <Text style={styles.installStepEmphasis}>Partager</Text> dans Safari.</Text>
+              </View>
+              <View style={styles.installStep}>
+                <View style={styles.installStepNumber}><Text style={styles.installStepNumberText}>2</Text></View>
+                <Text style={styles.installStepText}>Choisis <Text style={styles.installStepEmphasis}>Sur l’écran d’accueil</Text>.</Text>
+              </View>
+            </View>
+            <Text style={styles.installAndroidHint}>
+              Sur Android : ouvre le menu ⋮, puis « Ajouter à l’écran d’accueil ».
+            </Text>
+            <TouchableOpacity
+              style={styles.installModalButton}
+              onPress={dismissInstallGuide}
+              accessibilityRole="button"
+            >
+              <Text style={styles.installModalButtonText}>J’ai compris</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </Modal>
+
     </SafeAreaView>
   );
 }
@@ -343,6 +589,102 @@ const createStyles = (colors: typeof DARK_COLORS) => {
   },
   greeting: { fontSize: 24, fontWeight: '700', color: colors.text },
   subtitle: { fontSize: 14, color: colors.textSecondary, textTransform: 'capitalize', marginTop: 4 },
+  weatherSection: { marginBottom: 5 },
+  weatherHeading: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: SPACING.small,
+  },
+  weatherTitle: { color: colors.text, fontSize: 16, fontWeight: '700' },
+  weatherDayLabel: {
+    color: colors.primaryText,
+    fontSize: 12,
+    fontWeight: '700',
+    backgroundColor: colors.primarySoft,
+    paddingHorizontal: 10,
+    paddingVertical: 5,
+    borderRadius: RADIUS.control,
+  },
+  weatherBanner: {
+    minHeight: 84,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    padding: 12,
+    backgroundColor: colors.cardSecondary,
+    borderRadius: RADIUS.card,
+    borderWidth: 1,
+    borderColor: colors.primaryBorder,
+  },
+  weatherIconWrap: {
+    width: 48,
+    height: 48,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: colors.primarySoft,
+    borderRadius: RADIUS.control,
+  },
+  weatherSummary: { flex: 1, minWidth: 0 },
+  weatherLocation: { color: colors.text, fontSize: 15, fontWeight: '700' },
+  weatherCondition: { color: colors.textSecondary, fontSize: 12, marginTop: 3 },
+  weatherTemperatures: { flexDirection: 'row', alignItems: 'center', gap: 7 },
+  weatherTemperatureColumn: { alignItems: 'center', minWidth: 28 },
+  weatherTemperatureLabel: { color: colors.textMuted, fontSize: 9, fontWeight: '700' },
+  weatherTemperatureLow: { color: colors.textSecondary, fontSize: 15, fontWeight: '600', marginTop: 2 },
+  weatherTemperatureHigh: { color: colors.text, fontSize: 17, fontWeight: '700', marginTop: 2 },
+  weatherTemperatureDivider: { width: 1, height: 30, backgroundColor: colors.border },
+  installModalBackdrop: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 22,
+    backgroundColor: 'rgba(0, 0, 0, 0.55)',
+  },
+  installModal: {
+    width: '100%',
+    maxWidth: 400,
+    padding: 22,
+    backgroundColor: colors.card,
+    borderRadius: RADIUS.card,
+    borderWidth: 1,
+    borderColor: colors.border,
+  },
+  installModalHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  installModalIcon: {
+    width: 48,
+    height: 48,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: colors.primarySoft,
+    borderRadius: RADIUS.control,
+  },
+  installModalClose: { width: 38, height: 38, alignItems: 'center', justifyContent: 'center' },
+  installModalTitle: { color: colors.text, fontSize: 20, fontWeight: '700', marginTop: 18 },
+  installModalDescription: { color: colors.textSecondary, fontSize: 14, lineHeight: 20, marginTop: 8 },
+  installSteps: { gap: 14, marginTop: 20 },
+  installStep: { flexDirection: 'row', alignItems: 'center', gap: 11 },
+  installStepNumber: {
+    width: 28,
+    height: 28,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: colors.primarySoft,
+    borderRadius: 14,
+  },
+  installStepNumberText: { color: colors.primaryText, fontSize: 13, fontWeight: '700' },
+  installStepText: { flex: 1, color: colors.text, fontSize: 14, lineHeight: 20 },
+  installStepEmphasis: { color: colors.primaryText, fontWeight: '700' },
+  installAndroidHint: { color: colors.textSecondary, fontSize: 12, lineHeight: 17, marginTop: 17 },
+  installModalButton: {
+    minHeight: 46,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: 22,
+    backgroundColor: colors.primary,
+    borderRadius: RADIUS.control,
+  },
+  installModalButtonText: { color: '#FFFFFF', fontSize: 14, fontWeight: '700' },
   settingsBtn: {
     backgroundColor: colors.card,
     width: 44,
@@ -432,9 +774,9 @@ const createStyles = (colors: typeof DARK_COLORS) => {
     paddingVertical: 12,
     borderRadius: RADIUS.card,
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: colors.primaryBorder,
   },
-  restaurantText: { flex: 1, paddingRight: 10 },
+  restaurantText: { flex: 1, paddingRight: 10, borderRightWidth: 1, borderRightColor: colors.primaryBorder },
   restaurantName: { fontSize: 15, fontWeight: '600', color: colors.text },
   restaurantHours: { fontSize: 12, color: colors.textSecondary, marginTop: 3 },
   examHeader: {
@@ -458,7 +800,7 @@ const createStyles = (colors: typeof DARK_COLORS) => {
     padding: SPACING.card,
     borderRadius: RADIUS.card,
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: colors.primaryBorder,
   },
   emptyText: { color: colors.textSecondary, fontSize: 14 },
 });}

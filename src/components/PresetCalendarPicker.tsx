@@ -15,9 +15,7 @@ export default function PresetCalendarPicker({ selectedUrls, onToggleCalendar, o
   const isDark = useColorScheme() === 'dark';
   const [query, setQuery] = useState('');
   const [expandedDepartments, setExpandedDepartments] = useState<Record<string, boolean>>({});
-  const [expandedSubcategories, setExpandedSubcategories] = useState<Record<string, boolean>>(() =>
-    Object.fromEntries(PRESET_CALENDARS.map((preset) => [preset.department + '::' + preset.subcategory, true]))
-  );
+  const [expandedSubcategories, setExpandedSubcategories] = useState<Record<string, boolean>>({});
   const [visibleCounts, setVisibleCounts] = useState<Record<string, number>>({});
 
   const colors = {

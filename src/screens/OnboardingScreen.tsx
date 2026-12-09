@@ -7,10 +7,12 @@ import {
   TouchableOpacity,
   ActivityIndicator,
   KeyboardAvoidingView,
+  Linking,
   Platform,
   ScrollView,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Ionicons } from '@expo/vector-icons';
 import { clearCachedCourses, getSavedUrls, getUserName, saveIcsUrls, saveUserName, syncCoursesFromAde } from '../services/storage';
 import { useThemeColors, DARK_COLORS } from '../theme/colors';
 import PresetCalendarPicker from '../components/PresetCalendarPicker';
@@ -148,7 +150,6 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
               </TouchableOpacity>
             </View>
           )}
-          <Text style={styles.badge}>UNIVERSITÉ DE TOURS</Text>
           <Text style={styles.title}>Ton campus dans ta poche</Text>
           <Text style={styles.subtitle}>
             Emploi du temps hors-ligne, alertes de salles modifiées, devoirs et files d'attente RU. Sans création de compte.
@@ -249,6 +250,23 @@ export default function OnboardingScreen({ onComplete, onClose }: Props) {
               <Text style={styles.startBtnText}>Importer {calendarUrls.length === 1 ? 'mon calendrier' : 'mes calendriers'}</Text>
             )}
           </TouchableOpacity>
+          {Platform.OS === 'web' ? (
+            <View style={styles.androidReleaseSection}>
+              <TouchableOpacity
+                style={styles.androidReleaseButton}
+                onPress={() => void Linking.openURL('https://github.com/BaptisteGnr/KUBI/releases/tag/V2.0.0')}
+                accessibilityRole="button"
+                accessibilityLabel="Télécharger PolyApp pour Android"
+              >
+                <Ionicons name="logo-android" size={19} color="#FFFFFF" />
+                <Text style={styles.androidReleaseButtonText}>Télécharger l’application Android</Text>
+                <Ionicons name="open-outline" size={16} color="#FFFFFF" />
+              </TouchableOpacity>
+              <Text style={styles.androidReleaseNote}>
+                Le téléchargement de cette version est réservé aux appareils Android.
+              </Text>
+            </View>
+          ) : null}
           <Text style={styles.signStyle}>PolyApp — Projet open-source développé par Baptiste Garnier (DI3, Polytech Tours)</Text>
           <Text style={styles.signStyle}>Cette application n'est pas affiliée à l'Université de Tours et Polytech Tours.</Text>
         </ScrollView>
@@ -316,6 +334,19 @@ const createStyles = (colors: typeof DARK_COLORS) => StyleSheet.create({
     marginTop: 4,
   },
   startBtnText: { color: '#FFFFFF', fontSize: 16, fontWeight: '800' },
+  androidReleaseSection: { alignItems: 'center', marginTop: 16 },
+  androidReleaseButton: {
+    minHeight: 46,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 9,
+    paddingHorizontal: 16,
+    backgroundColor: '#218739',
+    borderRadius: 12,
+  },
+  androidReleaseButtonText: { color: '#FFFFFF', fontSize: 14, fontWeight: '700' },
+  androidReleaseNote: { color: colors.textSecondary, fontSize: 12, textAlign: 'center', marginTop: 8 },
   topRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',

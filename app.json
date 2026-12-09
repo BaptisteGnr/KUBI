@@ -4,11 +4,12 @@
     "slug": "KUBI",
     "web": {
       "name": "PolyApp",
-      "short_name": "PolyApp"
+      "short_name": "PolyApp",
+      "favicon": "./assets/app-icon.png"
     },
-    "version": "1.1.2",
+    "version": "2.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/app-icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": false,
@@ -22,8 +23,8 @@
       "package": "fr.campustours.app",
       "versionCode": 2,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundColor": "#161515"
+        "foregroundImage": "./assets/app-icon.png",
+        "backgroundColor": "#000000"
       }
     },
     "extra": {
@@ -35,7 +36,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/icon.png",
+          "image": "./assets/app-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#161515"
